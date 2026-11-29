@@ -1,449 +1,183 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Business Systems, CRM & Automation | Martinsburg WV & Northern Virginia | Prime Intelligence</title>
-<meta name="description" content="Prime Intelligence builds AI business systems, CRM automation, AI voice agents and connected websites for service businesses in Martinsburg, West Virginia, Northern Virginia and Maryland.">
-<link rel="canonical" href="https://goprimeintelligence.com/">
-<style>
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
-\*{box-sizing:border-box;margin:0;padding:0}
-:root{
---b:#000;
---p:#0d0d0d;
---p2:#151515;
---g:#C9A876;
---gl:#D8BE94;
---w:#fff;
---m:rgba(255,255,255,.66);
---l:rgba(201,168,118,.18);
-}
-html{scroll-behavior:smooth}
-body{
-background:var(--b);
-overflow-x:hidden;
-color:var(--w);
-font-family:Montserrat,sans-serif;
-line-height:1.65;
--webkit-font-smoothing:antialiased;
-}
-a{color:inherit}
-img,video{max-width:100%;display:block}
-nav{
-position:fixed;inset:0 0 auto 0;z-index:1000;
-padding:0 24px;background:rgba(0,0,0,.88);
-backdrop-filter:blur(14px);
-border-bottom:1px solid var(--l);
-}
-.nav-inner{width:100%;max-width:1180px;margin:0 auto;min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{
-text-decoration:none;
-font-family:'Cormorant Garamond',serif;
-font-size:1.5rem;
-letter-spacing:.04em;
-font-weight:700;
-}
-.brand span{color:var(--g);font-style:italic}
-.nav-links{display:flex;gap:24px;align-items:center;list-style:none}
-.nav-links a{
-text-decoration:none;font-size:.67rem;font-weight:600;
-letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.7)
-}
-.nav-links a:hover{color:var(--g)}
-.nav-cta{background:var(--g);color:#000!important;padding:10px 17px}
-.mobile-toggle{
-display:none;background:none;border:1px solid var(--l);
-color:var(--g);padding:8px 10px
-}
-.hero{
-min-height:92vh;padding:145px 24px 88px;
-display:flex;align-items:center;
-background:
-radial-gradient(circle at 68% 40%,rgba(201,168,118,.12),transparent 30%),
-linear-gradient(180deg,#050505 0%,#000 100%);
-border-bottom:1px solid var(--l);
-}
-.hero-grid{
-max-width:1180px;margin:auto;width:100%;
-display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center;
-}
-.eyebrow{
-color:var(--g);font-size:.65rem;font-weight:700;
-letter-spacing:.23em;text-transform:uppercase;margin-bottom:17px
-}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;line-height:1.05}
-h1{font-size:clamp(3.2rem,6.6vw,6.25rem);margin-bottom:24px}
-h1 span,h2 span{color:var(--g);font-style:italic}
-.hero-copy{
-max-width:690px;color:var(--m);
-font-size:clamp(.96rem,1.5vw,1.08rem);font-weight:300;margin-bottom:30px
-}
-.btn-row{display:flex;flex-wrap:wrap;gap:12px}
-.btn{
-display:inline-block;text-decoration:none;padding:14px 24px;
-font-size:.67rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase;
-transition:.2s;border:none;cursor:pointer
-}
-.btn-gold{background:var(--g);color:#000}
-.btn-gold:hover{background:var(--gl)}
-.btn-outline{border:1px solid rgba(201,168,118,.52);color:var(--g)}
-.btn-outline:hover{border-color:var(--g);color:#fff}
-.promo-shell{
-border:1px solid var(--l);
-padding:10px;background:#080808;
-box-shadow:0 25px 70px rgba(0,0,0,.38);
-}
-.promo-placeholder{
-aspect-ratio:16/9;
-display:flex;align-items:center;justify-content:center;text-align:center;
-background:
-radial-gradient(circle at 50% 40%,rgba(201,168,118,.14),transparent 42%),
-#050505;
-border:1px solid rgba(255,255,255,.05);
-padding:30px;color:rgba(255,255,255,.55);
-}
-.promo-placeholder strong{
-display:block;color:var(--g);font-family:'Cormorant Garamond',serif;
-font-size:2rem;margin-bottom:8px
-}
-.video-note{
-color:rgba(255,255,255,.35);
-font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;
-text-align:center;margin-top:10px
-}
-.promise{
-padding:40px 24px;background:var(--p);
-border-bottom:1px solid var(--l)
-}
-.promise-grid{
-max-width:1050px;margin:auto;
-display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center
-}
-.promise-item strong{
-display:block;color:var(--g);
-font-family:'Cormorant Garamond',serif;font-size:1.65rem
-}
-.promise-item span{
-color:rgba(255,255,255,.48);
-font-size:.62rem;text-transform:uppercase;letter-spacing:.1em
-}
-.section{padding:92px 24px}
-.section.alt{background:var(--p)}
-.inner{max-width:1120px;margin:auto}
-.center{text-align:center}
-.section-title{font-size:clamp(2.25rem,4.5vw,4rem);margin-bottom:18px}
-.section-copy{max-width:760px;margin:0 auto;color:var(--m);font-weight:300}
-.card-grid{
-display:grid;grid-template-columns:repeat(3,1fr);gap:2px;
-margin-top:42px
-}
-.card{
-background:#0d0d0d;padding:32px 28px;
-border-top:2px solid transparent
-}
-.card:hover{border-top-color:var(--g);background:#121212}
-.card-number{
-color:rgba(201,168,118,.28);
-font-family:'Cormorant Garamond',serif;font-size:3rem;line-height:1
-}
-.card h3{font-size:1.7rem;margin:10px 0 12px}
-.card p{color:var(--m);font-size:.86rem;font-weight:300;margin-bottom:18px}
-.card a{color:var(--g);text-decoration:none;font-size:.69rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
-.systems-grid,.aria-grid,.about-grid{
-display:grid;grid-template-columns:1fr 1fr;gap:58px;align-items:center
-}
-.feature-box{
-padding:30px;background:#090909;border:1px solid var(--l)
-}
-.feature-box h3{font-size:2rem;margin-bottom:14px}
-.feature-box p{color:var(--m);font-size:.9rem;margin-bottom:20px}
-.quote{
-margin-top:24px;padding:17px 19px;
-border-left:2px solid var(--g);
-background:rgba(201,168,118,.055);
-color:rgba(255,255,255,.76);font-size:.86rem
-}
-.ce-strip{
-padding:78px 24px;
-background:linear-gradient(90deg,#0b0b0b,#17130f,#0b0b0b);
-border-top:1px solid var(--l);border-bottom:1px solid var(--l)
-}
-.ce-grid{
-max-width:1120px;margin:auto;
-display:grid;grid-template-columns:1.25fr .75fr;gap:46px;align-items:center
-}
-.ce-strip h2{font-size:clamp(2.2rem,4vw,3.7rem);margin-bottom:15px}
-.ce-strip p{color:var(--m);max-width:760px}
-.status{
-display:inline-block;margin-top:16px;padding:9px 13px;
-border:1px solid rgba(201,168,118,.4);
-color:var(--g);font-size:.64rem;font-weight:700;letter-spacing:.12em;
-text-transform:uppercase
-}
-.about-photo{
-border:1px solid var(--l);padding:10px;background:#080808;
-}
-.about-photo img{
-width:100%;aspect-ratio:4/5;object-fit:cover
-}
-.about-copy p{color:var(--m);font-size:.92rem;font-weight:300;margin-bottom:15px}
-.final-cta{
-padding:105px 24px;text-align:center;background:#050505;
-border-top:1px solid var(--l)
-}
-.final-cta h2{font-size:clamp(2.2rem,4vw,3.8rem);margin-bottom:18px}
-.final-cta p{max-width:710px;margin:0 auto 28px;color:var(--m)}
-footer{
-padding:35px 42px;display:flex;align-items:center;justify-content:space-between;
-gap:20px;flex-wrap:wrap;border-top:1px solid rgba(201,168,118,.12)
-}
-.footer-links{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
-.footer-links a{
-text-decoration:none;color:rgba(255,255,255,.38);
-font-size:.64rem;text-transform:uppercase;letter-spacing:.09em
-}
-.footer-links a:hover{color:var(--g)}
-.footer-copy{color:rgba(255,255,255,.28);font-size:.65rem}
-@media(max-width:900px){
-nav{padding:0 18px}
-.mobile-toggle{display:block}
-.nav-links{
-display:none;position:absolute;top:69px;left:0;right:0;
-flex-direction:column;align-items:stretch;gap:0;
-background:#050505;border-bottom:1px solid var(--l)
-}
-.nav-links.open{display:flex}
-.nav-links li a{display:block;padding:15px 20px}
-.hero-grid,.systems-grid,.aria-grid,.about-grid,.ce-grid{grid-template-columns:1fr}
-.card-grid{grid-template-columns:1fr}
-.promise-grid{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:600px){
-.hero{padding:115px 16px 68px}
-.section{padding:68px 16px}
-.promise-grid{grid-template-columns:1fr 1fr;gap:22px 10px}
-.btn-row{flex-direction:column;align-items:stretch}
-.btn{text-align:center}
-footer{padding:28px 16px}
-}
-/\* FIVE P'S HOMEPAGE ADDITION \*/
-.fiveps-home{padding:88px 24px;background:linear-gradient(90deg,#0b0b0b,#17130f,#0b0b0b);border-top:1px solid var(--l);border-bottom:1px solid var(--l)}
-.fiveps-home-inner{width:100%;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center}
-.fiveps-home-copy p{color:var(--m);font-size:.92rem;font-weight:300;margin-bottom:14px}
-.fiveps-home-tag{font-family:'Cormorant Garamond',serif;font-size:1.45rem!important;color:#fff!important;font-weight:600!important}
-.fiveps-home-cover{display:block;width:min(100%,370px);margin:0 auto;filter:drop-shadow(0 25px 35px rgba(0,0,0,.45))}
-.fiveps-badges{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 26px}
-.fiveps-badges span{border:1px solid rgba(201,168,118,.4);padding:8px 10px;color:var(--g);font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
-@media(max-width:900px){.fiveps-home-inner{grid-template-columns:1fr}}
-@media(max-width:600px){.fiveps-home{padding:68px 16px}.fiveps-home-cover{max-width:310px}}
-<br>
-/\* BUSINESS FUNDING RESOURCE \*/
-.funding-home{padding:88px 24px;background:linear-gradient(135deg,#070707 0%,#14110d 50%,#070707 100%);border-top:1px solid var(--l);border-bottom:1px solid var(--l)}
-.funding-home-inner{width:100%;max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
-.funding-home-copy p{color:var(--m);font-size:.92rem;font-weight:300;margin-bottom:14px}
-.funding-points{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0 27px}
-.funding-point{padding:15px 16px;border:1px solid rgba(201,168,118,.25);background:rgba(0,0,0,.25);font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.78)}
-.funding-panel{padding:34px;background:#090909;border:1px solid var(--l);box-shadow:0 25px 70px rgba(0,0,0,.28)}
-.funding-panel h3{font-size:2rem;margin-bottom:12px}
-.funding-panel p{color:var(--m);font-size:.88rem;margin-bottom:18px}
-.funding-steps{list-style:none;counter-reset:funding;margin:22px 0}
-.funding-steps li{counter-increment:funding;position:relative;padding:12px 0 12px 42px;border-bottom:1px solid rgba(201,168,118,.12);color:rgba(255,255,255,.75);font-size:.82rem}
-.funding-steps li:before{content:counter(funding);position:absolute;left:0;top:10px;width:26px;height:26px;border:1px solid var(--g);color:var(--g);display:flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:700}
-.funding-disclosure{font-size:.68rem!important;color:rgba(255,255,255,.4)!important;margin-top:18px!important}
-@media(max-width:900px){.funding-home-inner{grid-template-columns:1fr}}
-@media(max-width:600px){.funding-home{padding:68px 16px}.funding-points{grid-template-columns:1fr}}
-<br>
-\n/* PRIME INTELLIGENCE MOTION SYSTEM — 2026 */
-:root{--motion-ease:cubic-bezier(.22,.8,.22,1)}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at var(--mx,70%) var(--my,20%),rgba(201,168,118,.075),transparent 24%);transition:background .2s linear}
-nav{transition:background .35s ease,border-color .35s ease,box-shadow .35s ease}
-nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.28);border-bottom-color:rgba(201,168,118,.28)}
-.hero{position:relative;overflow:hidden;isolation:isolate}
-.hero:after{content:none!important;display:none!important}
-<br>
-<br>
-.hero-grid>div:first-child>*{opacity:0;transform:translateY(26px);animation:piHeroIn .9s var(--motion-ease) forwards}
-.hero-grid>div:first-child>.eyebrow{animation-delay:.08s}.hero-grid>div:first-child>h1{animation-delay:.18s}.hero-grid>div:first-child>.hero-copy{animation-delay:.3s}.hero-grid>div:first-child>.btn-row{animation-delay:.42s}
-.hero .promo-shell{opacity:0;transform:translateX(34px) scale(.97);animation:piHeroMedia 1.05s .3s var(--motion-ease) forwards;transition:transform .35s var(--motion-ease),box-shadow .35s ease,border-color .35s ease}
-.hero .promo-shell:hover{transform:translateY(-6px);box-shadow:0 34px 90px rgba(0,0,0,.55),0 0 40px rgba(201,168,118,.08);border-color:rgba(201,168,118,.42)}
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--motion-ease),transform .8s var(--motion-ease)}
-.reveal.reveal-left{transform:translateX(-38px)}.reveal.reveal-right{transform:translateX(38px)}
-.reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
-.stagger>*{opacity:0;transform:translateY(24px);transition:opacity .7s var(--motion-ease),transform .7s var(--motion-ease)}
-.stagger.is-visible>*{opacity:1;transform:none}.stagger.is-visible>*:nth-child(2){transition-delay:.08s}.stagger.is-visible>*:nth-child(3){transition-delay:.16s}.stagger.is-visible>*:nth-child(4){transition-delay:.24s}.stagger.is-visible>*:nth-child(5){transition-delay:.32s}.stagger.is-visible>*:nth-child(6){transition-delay:.40s}
-.card,.feature-box,.funding-point,.funding-panel,.about-photo{transition:transform .32s var(--motion-ease),border-color .32s ease,background .32s ease,box-shadow .32s ease}
-.card:hover,.feature-box:hover,.funding-panel:hover{transform:translateY(-7px);border-color:rgba(201,168,118,.45);box-shadow:0 22px 60px rgba(0,0,0,.3)}
-.funding-point:hover{transform:translateY(-3px);border-color:rgba(201,168,118,.55);background:rgba(201,168,118,.06)}
-.btn{position:relative;overflow:hidden;transform:translateZ(0);transition:transform .22s ease,background .22s ease,border-color .22s ease,color .22s ease,box-shadow .22s ease}
-.btn:after{content:"";position:absolute;inset:0;transform:translateX(-130%) skewX(-18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transition:transform .55s ease}
-.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.25)}.btn:hover:after{transform:translateX(130%) skewX(-18deg)}
-.eyebrow{position:relative;display:inline-block}.eyebrow:after{content:"";display:block;width:0;height:1px;background:var(--g);margin-top:7px;transition:width .8s var(--motion-ease)}.is-visible .eyebrow:after,.eyebrow.is-visible:after{width:46px}
-.fiveps-home-cover{transition:transform .18s linear,filter .35s ease;will-change:transform}.fiveps-home-cover:hover{filter:drop-shadow(0 34px 45px rgba(0,0,0,.58))}
-.about-photo img{transition:transform .7s var(--motion-ease)}.about-photo{overflow:hidden}.about-photo:hover img{transform:scale(1.025)}
-@keyframes piHeroIn{to{opacity:1;transform:none}}@keyframes piHeroMedia{to{opacity:1;transform:none}}@keyframes piOrbit{to{transform:rotate(360deg)}}@keyframes piOrbitReverse{to{transform:rotate(-360deg)}}
-@media(max-width:900px){.reveal.reveal-left,.reveal.reveal-right{transform:translateY(28px)}.reveal.is-visible{transform:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero:before,.hero:after{animation:none}.hero-grid>div:first-child>*,.hero .promo-shell,.reveal,.stagger>*,.fiveps-home-cover{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}.btn:after{display:none}}
-<br>
-<br>
-/* HERO VIDEO BACKGROUND */
-.hero{position:relative;overflow:hidden;background:#000;}
-.hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.58;pointer-events:none;}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.56) 48%,rgba(0,0,0,.42) 100%),linear-gradient(180deg,rgba(0,0,0,.16),rgba(0,0,0,.48));pointer-events:none;}
-.hero-grid{position:relative;z-index:2;grid-template-columns:minmax(0,760px) 1fr;}
-.hero-brand-watermark{position:absolute;right:clamp(28px,6vw,100px);top:50%;transform:translateY(-50%);z-index:2;width:clamp(250px,30vw,500px);max-height:58%;object-fit:contain;opacity:1;filter:brightness(1.18) contrast(1.08) drop-shadow(0 14px 35px rgba(0,0,0,.65)) drop-shadow(0 0 22px rgba(201,168,118,.22));pointer-events:none;}
-@media(max-width:900px){.hero-brand-watermark{right:50%;top:auto;bottom:34px;transform:translateX(50%);width:min(58vw,340px);opacity:1;}}
-@media(max-width:600px){.hero-brand-watermark{width:min(68vw,300px);bottom:24px;opacity:1;}}
-.hero .promo-shell{display:none;}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-bg-video{opacity:.52}.hero::before{background:linear-gradient(180deg,rgba(0,0,0,.48),rgba(0,0,0,.68));}}
-@media(prefers-reduced-motion:reduce){.hero-bg-video{display:none}.hero{background:radial-gradient(circle at 68% 40%,rgba(201,168,118,.12),transparent 30%),linear-gradient(180deg,#050505 0%,#000 100%);}}
-</style>
-<meta name="robots" content="index,follow,max-image-preview:large,max-video-preview:-1">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Prime Intelligence | AI Business Systems in Martinsburg WV & Northern Virginia">
-<meta property="og:description" content="AI business systems, CRM, automation, AI voice agents and connected websites for service businesses in Martinsburg, West Virginia, Northern Virginia and Maryland.">
-<meta property="og:site_name" content="Prime Intelligence">
-<meta property="og:url" content="https://goprimeintelligence.com/">
-<meta property="og:image" content="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6accf44a3c666179ba6a6d91.png">
-<meta property="og:image:secure_url" content="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6accf44a3c666179ba6a6d91.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Prime Intelligence | AI Business Systems in Martinsburg WV & Northern Virginia">
-<meta name="twitter:description" content="AI business systems, CRM, automation and AI voice solutions for service businesses in Martinsburg, West Virginia, Northern Virginia and Maryland.">
-<meta name="twitter:image" content="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6accf44a3c666179ba6a6d91.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://goprimeintelligence.com/#organization","name":"Prime Intelligence","url":"https://goprimeintelligence.com/","founder":{"@type":"Person","name":"Juwan Davis"},"logo":"https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6accf44a3c666179ba6a6d91.png","description":"Prime Intelligence designs and implements AI business systems, CRM automation, AI voice agents, connected websites and workflow automation for service businesses.","areaServed":[{"@type":"City","name":"Martinsburg"},{"@type":"AdministrativeArea","name":"Eastern Panhandle of West Virginia"},{"@type":"AdministrativeArea","name":"Northern Virginia"},{"@type":"AdministrativeArea","name":"Maryland"}],"knowsAbout":["AI business systems","CRM implementation","business process automation","AI voice agents","lead follow-up automation","reputation management","conversion-focused websites"]},{"@type":"WebSite","@id":"https://goprimeintelligence.com/#website","name":"Prime Intelligence","url":"https://goprimeintelligence.com/","publisher":{"@id":"https://goprimeintelligence.com/#organization"}},{"@type":"Service","name":"AI Business Systems and CRM Automation","provider":{"@id":"https://goprimeintelligence.com/#organization"},"serviceType":["CRM implementation","Business process automation","AI voice agents","Website and CRM integrations","Lead follow-up automation"],"areaServed":[{"@type":"AdministrativeArea","name":"West Virginia"},{"@type":"AdministrativeArea","name":"Virginia"},{"@type":"AdministrativeArea","name":"Maryland"}]},{"@type":"EducationalOrganization","@id":"https://goprimeintelligence.com/#prime-view-media-education","name":"Prime View Media Education","description":"Approved educational provider with the West Virginia Real Estate Commission. CE Broker Tracking #50-69092.","areaServed":{"@type":"AdministrativeArea","name":"West Virginia"}},{"@type":"Book","name":"The Five P's Realtor Playbook","author":{"@type":"Person","name":"Juwan Davis"},"image":"https://assets.cdn.filesafe.space/gavTC8aLScC5GLrOFxgO/media/6ab656da1f3be2be1bab48cc.png","url":"https://goprimeintelligence.com/fiveps"},{"@type":"Service","name":"Business Funding & Credit Resource","provider":{"@id":"https://goprimeintelligence.com/#organization"},"url":"https://goprimeintelligence.com/vip","description":"Referral resource for business funding, business credit and fundability options through a third-party funding partner."}]}</script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Business Systems, CRM &amp; AI Automation | Martinsburg WV &amp; Northern Virginia | Prime Intelligence</title>
+<meta content="Prime Intelligence builds connected websites, CRM systems, business automation and AI voice agents for service businesses in Martinsburg, Northern Virginia, Maryland and Washington, DC." name="description"/>
+<link href="https://goprimeintelligence.com/" rel="canonical"/>
+<meta content="index,follow,max-image-preview:large,max-video-preview:-1" name="robots"/>
+<meta content="website" property="og:type"/>
+<meta content="Prime Intelligence | Business Systems, CRM &amp; AI Automation" property="og:title"/>
+<meta content="Prime Intelligence builds connected websites, CRM systems, business automation and AI voice agents for service businesses in Martinsburg, Northern Virginia, Maryland and Washington, DC." property="og:description"/>
+<meta content="Prime Intelligence" property="og:site_name"/>
+<meta content="https://goprimeintelligence.com/" property="og:url"/>
+<meta content="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png" property="og:image"/>
+<meta content="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png" property="og:image:secure_url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Prime Intelligence | Business Systems, CRM &amp; AI Automation" name="twitter:title"/>
+<meta content="Prime Intelligence builds connected websites, CRM systems, business automation and AI voice agents for service businesses in Martinsburg, Northern Virginia, Maryland and Washington, DC." name="twitter:description"/>
+<meta content="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png" name="twitter:image"/>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://goprimeintelligence.com/#organization",
+      "name": "Prime Intelligence",
+      "url": "https://goprimeintelligence.com/",
+      "founder": {
+        "@type": "Person",
+        "name": "Juwan Davis"
+      },
+      "logo": "https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png",
+      "description": "Prime Intelligence builds connected websites, CRM systems, business automation and AI voice agents for service businesses in Martinsburg, Northern Virginia, Maryland and Washington, DC.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Martinsburg, West Virginia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Eastern Panhandle of West Virginia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Northern Virginia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Maryland"
+        },
+        {
+          "@type": "City",
+          "name": "Washington, DC"
+        }
+      ],
+      "knowsAbout": [
+        "AI business systems",
+        "CRM implementation",
+        "business process automation",
+        "AI voice agents",
+        "lead follow-up automation",
+        "reputation management",
+        "conversion-focused websites"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://goprimeintelligence.com/#website",
+      "name": "Prime Intelligence",
+      "url": "https://goprimeintelligence.com/",
+      "publisher": {
+        "@id": "https://goprimeintelligence.com/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "AI Business Systems and CRM Automation",
+      "provider": {
+        "@id": "https://goprimeintelligence.com/#organization"
+      },
+      "serviceType": [
+        "CRM implementation",
+        "Business process automation",
+        "AI voice agents",
+        "Website and CRM integrations",
+        "Lead follow-up automation"
+      ],
+      "areaServed": [
+        {
+          "@type": "AdministrativeArea",
+          "name": "West Virginia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Virginia"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Maryland"
+        },
+        {
+          "@type": "City",
+          "name": "Washington, DC"
+        }
+      ]
+    },
+    {
+      "@type": "EducationalOrganization",
+      "@id": "https://goprimeintelligence.com/#prime-view-media-education",
+      "name": "Prime View Media Education",
+      "description": "Approved educational provider with the West Virginia Real Estate Commission. CE Broker Tracking #50-69092.",
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "West Virginia"
+      }
+    },
+    {
+      "@type": "Book",
+      "name": "The Five P's Realtor Playbook",
+      "author": {
+        "@type": "Person",
+        "name": "Juwan Davis"
+      },
+      "image": "https://assets.cdn.filesafe.space/gavTC8aLScC5GLrOFxgO/media/6ab656da1f3be2be1bab48cc.png",
+      "url": "https://goprimeintelligence.com/fiveps"
+    },
+    {
+      "@type": "Service",
+      "name": "Business Funding & Credit Resource",
+      "provider": {
+        "@id": "https://goprimeintelligence.com/#organization"
+      },
+      "url": "https://goprimeintelligence.com/vip",
+      "description": "Referral resource for business funding, business credit and fundability options through a third-party funding partner."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://goprimeintelligence.com/#webpage",
+      "url": "https://goprimeintelligence.com/",
+      "name": "Business Systems, CRM & AI Automation | Martinsburg WV & Northern Virginia | Prime Intelligence",
+      "description": "Prime Intelligence builds connected websites, CRM systems, business automation and AI voice agents for service businesses in Martinsburg, Northern Virginia, Maryland and Washington, DC.",
+      "isPartOf": {
+        "@id": "https://goprimeintelligence.com/#website"
+      },
+      "about": {
+        "@id": "https://goprimeintelligence.com/#organization"
+      }
+    }
+  ]
+}</script>
+<style>@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Montserrat:wght@400;500;600;700&display=swap');
+:root{--b:#000;--p:#0d0d0d;--g:#C9A876;--gl:#D8BE94;--w:#fff;--m:#bcbcbc;--l:rgba(201,168,118,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--b);color:var(--w);font:400 16px/1.65 Montserrat,Arial,sans-serif}a{color:inherit}img,video{display:block;max-width:100%}h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.08;margin:0 0 18px}p{margin:0 0 16px}h1 span,h2 span{color:var(--g);font-style:italic}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--gl);outline-offset:4px}nav{position:sticky;top:0;z-index:1000;background:#080808;border-bottom:1px solid var(--l);padding:0 24px}.nav-inner{max-width:1320px;margin:auto;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;flex-shrink:0;text-decoration:none}.brand img{width:220px;height:60px;object-fit:contain;object-position:left center}.nav-links,.nav-group ul,.footer-links{list-style:none;margin:0;padding:0}.nav-links{display:flex;align-items:center;gap:20px}.nav-links a,.nav-links summary{font-size:.69rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;cursor:pointer;color:#ddd}.nav-links a:hover,.nav-links summary:hover{color:var(--g)}.nav-group{position:relative}.nav-group ul{position:absolute;min-width:200px;top:100%;left:0;background:#151515;border:1px solid var(--l);padding:8px}.nav-group ul a{display:block;padding:10px}.nav-cta,.btn-gold{background:var(--g);color:#000!important}.nav-cta{padding:12px 17px;display:inline-block}.mobile-toggle{display:none;color:var(--g);background:transparent;border:1px solid var(--l);padding:10px 14px;font:inherit}.hero{min-height:clamp(600px,84vh,900px);display:flex;align-items:center;position:relative;isolation:isolate;overflow:hidden;padding:90px 24px;border-bottom:1px solid var(--l);background:#080808}.hero-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.65}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.45));z-index:-1}.hero-grid{width:100%;max-width:1180px;margin:auto}.hero-grid>div{max-width:780px}.eyebrow{color:var(--g);font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:16px}h1{font-size:clamp(3.2rem,7vw,6.4rem)}.hero-copy{font-size:1.06rem;color:#dedede;max-width:690px;margin-bottom:28px}.btn-row{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-block;padding:14px 22px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;transition:background .2s,color .2s;border:1px solid transparent}.btn-gold:hover{background:var(--gl)}.btn-outline{border-color:var(--g);color:var(--g)}.btn-outline:hover{background:var(--g);color:#000}.promise{padding:32px 24px;background:var(--p);border-bottom:1px solid var(--l)}.promise-grid{display:grid;grid-template-columns:repeat(4,1fr);max-width:1120px;margin:auto;gap:16px;text-align:center}.promise-item strong{display:block;font:700 1.8rem 'Cormorant Garamond',Georgia,serif;color:var(--g)}.promise-item span{font-size:.75rem;color:var(--m)}.section,.fiveps-home,.funding-home,.juwan-connect-home,.final-cta{padding:76px 24px}.section.alt,.fiveps-home,.funding-home,.juwan-connect-home{background:var(--p);border-bottom:1px solid var(--l)}.inner,.fiveps-home-inner,.funding-home-inner,.juwan-connect-inner{max-width:1120px;margin:auto;width:100%}.center,.final-cta{text-align:center}.section-title,.final-cta h2{font-size:clamp(2.4rem,4.5vw,3.8rem)}.section-copy{max-width:760px;color:var(--m);margin:0 auto 16px}.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:32px;text-align:left}.card,.feature-box,.funding-panel,.juwan-connect-panel{background:#141414;padding:28px;border:1px solid var(--l);min-width:0}.card-number{color:var(--g);font:600 2rem 'Cormorant Garamond',Georgia,serif}.card h3,.feature-box h3,.funding-panel h3,.juwan-connect-panel h3{font-size:1.9rem}.card p,.feature-box p,.funding-panel p,.juwan-connect-panel p,.about-copy p,.fiveps-home-copy p,.funding-home-copy p,.juwan-connect-copy p{color:var(--m);font-size:.94rem}.card a{color:var(--g);font-size:.75rem;font-weight:700;text-decoration:none}.systems-grid,.aria-grid,.about-grid,.fiveps-home-inner,.funding-home-inner,.juwan-connect-inner,.newsletter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:28px}.systems-grid>*,.aria-grid>*,.about-grid>*,.fiveps-home-inner>*,.funding-home-inner>*,.juwan-connect-inner>*,.newsletter-grid>*{min-width:0}.newsletter-grid{grid-template-columns:minmax(0,1fr) auto}.btn{max-width:100%;overflow-wrap:break-word}.quote{border-left:2px solid var(--g);padding:14px 18px;background:rgba(201,168,118,.08);margin:20px 0;color:#ddd}.about-photo img{width:100%;max-height:540px;object-fit:cover;object-position:center}.fiveps-home-cover{width:min(100%,340px);margin:auto}.fiveps-badges,.funding-points{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}.fiveps-badges span,.funding-point{border:1px solid var(--l);padding:8px 10px;color:var(--g);font-size:.7rem}.fiveps-home-tag{font-weight:600}.funding-steps,.juwan-connect-list{padding-left:22px;color:var(--m)}.funding-steps li,.juwan-connect-list li{padding:6px 0}.funding-disclosure{font-size:.76rem!important}.newsletter-action{justify-self:end}.final-cta p{max-width:710px;margin:0 auto 24px;color:var(--m)}footer{padding:32px 24px;border-top:1px solid var(--l);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}.footer-links{display:flex;flex-wrap:wrap;gap:14px;max-width:780px}.footer-links a,.footer-copy{font-size:.72rem;color:var(--m);text-decoration:none}.footer-links a:hover{color:var(--g)}
+@media(max-width:1100px){.mobile-toggle{display:block}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#080808;padding:12px 24px;max-height:calc(100dvh - 76px);overflow:auto;border-bottom:1px solid var(--l)}.nav-links.open{display:block}.nav-links>li>a,.nav-links summary{display:block;padding:12px 0}.nav-links summary{list-style:disclosure-closed}.nav-group ul{position:static;border:0;padding:0 0 0 14px}.nav-cta{text-align:center}.brand img{width:185px}}@media(max-width:760px){.hero{min-height:620px;padding:60px 20px}.hero:before{background:rgba(0,0,0,.65)}.section,.fiveps-home,.funding-home,.juwan-connect-home,.final-cta{padding:54px 20px}.card-grid,.systems-grid,.aria-grid,.about-grid,.fiveps-home-inner,.funding-home-inner,.juwan-connect-inner,.newsletter-grid{grid-template-columns:minmax(0,1fr);gap:22px}.promise-grid{grid-template-columns:repeat(2,1fr)}.btn-row{flex-direction:column;align-items:stretch}.btn{text-align:center}.brand img{width:165px;height:56px}.nav-inner{min-height:68px}.card,.feature-box,.funding-panel,.juwan-connect-panel{padding:22px}.newsletter-action{justify-self:start}.hero-copy{font-size:.95rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-bg-video{display:none}.btn{transition:none}}
 
-<style id="prime-home-motion-v2">
-:root{--pi-ease:cubic-bezier(.2,.75,.22,1)}
-.pi2-reveal{opacity:0;transform:translateY(42px);transition:opacity .82s var(--pi-ease),transform .82s var(--pi-ease)}
-.pi2-reveal.pi2-left{transform:translateX(-52px)}
-.pi2-reveal.pi2-right{transform:translateX(52px)}
-.pi2-reveal.pi2-scale{transform:translateY(24px) scale(.965)}
-.pi2-reveal.pi2-visible{opacity:1;transform:none}
-.pi2-stagger>*{opacity:0;transform:translateY(28px);transition:opacity .68s var(--pi-ease),transform .68s var(--pi-ease)}
-.pi2-stagger.pi2-visible>*{opacity:1;transform:none}
-.pi2-stagger.pi2-visible>*:nth-child(2){transition-delay:.07s}
-.pi2-stagger.pi2-visible>*:nth-child(3){transition-delay:.14s}
-.pi2-stagger.pi2-visible>*:nth-child(4){transition-delay:.21s}
-.pi2-stagger.pi2-visible>*:nth-child(5){transition-delay:.28s}
-.pi2-stagger.pi2-visible>*:nth-child(6){transition-delay:.35s}
-
-.promise-item{transition:transform .3s var(--pi-ease),background .3s ease}
-.promise-item:hover{transform:translateY(-5px)}
-.card{position:relative;overflow:hidden;transition:transform .34s var(--pi-ease),box-shadow .34s ease,border-color .34s ease,background .34s ease}
-.card:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--g),transparent);transform:scaleX(0);transition:transform .45s var(--pi-ease)}
-.card:hover{transform:translateY(-8px);box-shadow:0 24px 65px rgba(0,0,0,.32)}
-.card:hover:after{transform:scaleX(1)}
-.feature-box,.funding-panel,.about-photo{transition:transform .34s var(--pi-ease),box-shadow .34s ease,border-color .34s ease}
-.feature-box:hover,.funding-panel:hover,.about-photo:hover{transform:translateY(-7px);box-shadow:0 24px 65px rgba(0,0,0,.34);border-color:rgba(201,168,118,.48)}
-.quote{transition:transform .3s var(--pi-ease),background .3s ease,border-color .3s ease}
-.quote:hover{transform:translateX(7px);background:rgba(201,168,118,.075);border-color:var(--g)}
-.funding-step,.funding-steps li{transition:transform .28s var(--pi-ease),color .28s ease}
-.funding-steps li:hover{transform:translateX(6px);color:#fff}
-.fiveps-badges span{transition:transform .25s var(--pi-ease),background .25s ease,border-color .25s ease}
-.fiveps-badges span:hover{transform:translateY(-3px);background:rgba(201,168,118,.07);border-color:var(--g)}
-.fiveps-home-cover{animation:piBookFloat 5.5s ease-in-out infinite}
-@keyframes piBookFloat{0%,100%{transform:translateY(0) rotate(-.35deg)}50%{transform:translateY(-11px) rotate(.35deg)}}
-
-.hero-brand-watermark{animation:piLogoBreathe 5s ease-in-out infinite}
-@keyframes piLogoBreathe{
- 0%,100%{filter:brightness(1.18) contrast(1.08) drop-shadow(0 14px 35px rgba(0,0,0,.65)) drop-shadow(0 0 18px rgba(201,168,118,.18))}
- 50%{filter:brightness(1.26) contrast(1.08) drop-shadow(0 16px 40px rgba(0,0,0,.68)) drop-shadow(0 0 34px rgba(201,168,118,.34))}
-}
-
-.section-title span{position:relative}
-.section-title span:after{content:"";position:absolute;left:0;right:0;bottom:-5px;height:1px;background:linear-gradient(90deg,var(--g),transparent);transform:scaleX(0);transform-origin:left;transition:transform .85s .15s var(--pi-ease)}
-.pi2-visible .section-title span:after,.section-title.pi2-visible span:after{transform:scaleX(1)}
-
-@media(max-width:900px){
- .pi2-reveal.pi2-left,.pi2-reveal.pi2-right{transform:translateY(34px)}
- .pi2-reveal.pi2-visible{transform:none}
-}
-@media(prefers-reduced-motion:reduce){
- .pi2-reveal,.pi2-stagger>*,.fiveps-home-cover,.hero-brand-watermark{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}
-}
-</style>
-
-
-<style id="juwan-connect-home-section-css">
-.juwan-connect-home{
-  padding:88px 24px;
-  background:linear-gradient(135deg,#070707 0%,#12100d 52%,#070707 100%);
-  border-top:1px solid var(--l);
-  border-bottom:1px solid var(--l);
-  position:relative;
-  overflow:hidden;
-}
-.juwan-connect-home:before{
-  content:"";
-  position:absolute;
-  width:420px;height:420px;border-radius:50%;
-  right:-150px;top:-190px;
-  background:radial-gradient(circle,rgba(201,168,118,.12),transparent 68%);
-  pointer-events:none;
-}
-.juwan-connect-inner{
-  width:100%;max-width:1120px;margin:0 auto;
-  display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:center;
-  position:relative;z-index:1;
-}
-.juwan-connect-copy p{
-  color:var(--m);font-size:.92rem;font-weight:300;margin-bottom:14px;
-}
-.juwan-connect-panel{
-  padding:34px;background:#090909;border:1px solid var(--l);
-  box-shadow:0 25px 70px rgba(0,0,0,.28);
-}
-.juwan-connect-panel h3{font-size:2rem;margin-bottom:12px}
-.juwan-connect-panel p{color:var(--m);font-size:.88rem;margin-bottom:20px}
-.juwan-connect-list{list-style:none;margin:0 0 24px;padding:0}
-.juwan-connect-list li{
-  padding:11px 0;border-bottom:1px solid rgba(201,168,118,.12);
-  color:rgba(255,255,255,.76);font-size:.8rem;
-}
-.juwan-connect-list li:before{content:"→";color:var(--g);margin-right:10px}
-@media(max-width:900px){.juwan-connect-inner{grid-template-columns:1fr}}
-@media(max-width:600px){.juwan-connect-home{padding:68px 16px}}
-</style>
-
-
-</head>
+@media(min-width:1101px) and (max-width:1350px){.nav-inner{gap:12px}.nav-links{gap:12px}.nav-links a,.nav-links summary{letter-spacing:.025em;font-size:.65rem}}
+</style></head>
 <body>
-
 <nav>
 <div class="nav-inner">
-<a class="brand" href="https://goprimeintelligence.com/">Prime <span>Intelligence</span></a>
-<button class="mobile-toggle" aria-label="Toggle navigation" onclick="document.querySelector('.nav-links').classList.toggle('open')">Menu</button>
-<ul class="nav-links">
-<li><a href="https://goprimeintelligence.com/">Home</a></li>
-<li><a href="https://goprimeintelligence.com/services">Services</a></li>
-<li><a href="https://goprimeintelligence.com/websites">Websites</a></li>
-<li><a href="https://goprimeintelligence.com/sysb4scale">Systems Before Scale</a></li>
-<li><a href="https://goprimeintelligence.com/aria">Aria</a></li>
-<li><a href="https://goprimeintelligence.com/avatar">Avatar</a></li>
-<li><a href="https://goprimeintelligence.com/pricing">Pricing</a></li>
-<li><a href="https://goprimeintelligence.com/vip">Funding</a></li>
-<li><a href="https://goprimeintelligence.com/fiveps">Five P's</a></li>
-<li><a class="nav-cta" href="https://api.primeview-media.com/widget/survey/vYqQxRaoPtBktnI50FiI">Start Here</a></li>
-</ul>
+<a class="brand" href="https://goprimeintelligence.com/"><img alt="Prime Intelligence" src="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png"/></a>
+<button aria-controls="pi-navigation" aria-expanded="false" aria-label="Toggle navigation" class="mobile-toggle" type="button">Menu</button>
+<ul class="nav-links" id="pi-navigation"><li><a href="/">Home</a></li><li><a href="/services">Services</a></li><li><a href="/websites">Websites</a></li><li><a href="/sysb4scale">Systems Before Scale</a></li><li class="nav-group"><details><summary>AI Solutions</summary><ul><li><a href="/aria">Aria</a></li><li><a href="/avatar">AI Avatars</a></li></ul></details></li><li class="nav-group"><details><summary>Resources</summary><ul><li><a href="/fiveps">Five P's</a></li><li><a href="/vip">Funding</a></li><li><a href="https://juwandavisphotography.com/connect">Connect</a></li></ul></details></li><li><a href="/#newsletter">Newsletter</a></li><li><a href="https://goprimeintelligence.com/contact">Contact</a></li><li><a class="nav-cta" href="https://api.primeview-media.com/widget/survey/vYqQxRaoPtBktnI50FiI">Start Here</a></li></ul>
 </div>
-</nav>
+</nav><main id="main-content">
 <header class="hero">
-<video class="hero-bg-video" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1" src="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6a793ebc9994d35aa04060e7.mp4"></video>
+<video aria-hidden="true" autoplay="" class="hero-bg-video" loop="" muted="" playsinline="" preload="metadata" src="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6a793ebc9994d35aa04060e7.mp4" tabindex="-1"></video>
 <div class="hero-grid">
 <div>
 <div class="eyebrow">AI Business Systems • CRM • Automation • AI Agents</div>
-<h1>AI business systems for <span>Martinsburg &amp; Northern Virginia.</span></h1>
-<p class="hero-copy">Prime Intelligence designs and implements AI-powered business systems for service businesses in Martinsburg, West Virginia, Northern Virginia, Maryland and beyond. Connect your website, CRM, lead capture, appointment scheduling, customer follow-up and AI voice agents into one practical workflow—built around how your business actually operates.</p>
+<h1>Business systems that <span>work together.</span></h1>
+<p class="hero-copy">Prime Intelligence helps service businesses in Martinsburg, West Virginia, Northern Virginia, Maryland and Washington, DC connect websites, CRM, lead capture, scheduling, customer follow-up and AI voice agents into one practical workflow.</p>
 <div class="btn-row">
 <a class="btn btn-gold" href="https://api.primeview-media.com/widget/survey/vYqQxRaoPtBktnI50FiI">Start With a Systems Audit</a>
 <a class="btn btn-outline" href="tel:+15718372665">Call Aria • 571-837-2665</a>
 <a class="btn btn-outline" href="https://goprimeintelligence.com/services">Explore Services</a>
 <a class="btn btn-outline" href="https://goprimeintelligence.com/websites">Website Options</a>
-</div>
-</div>
-<div class="promo-shell" id="prime-promo-video">
-<video controls playsinline preload="metadata" src="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6a793ebc9994d35aa04060e7.mp4"></video>
-<div class="video-note">Prime Intelligence promo • Missed-call text back</div>
+<a class="btn btn-outline" href="#newsletter">Join the Newsletter</a></div>
 </div>
 </div>
 </header>
@@ -454,7 +188,7 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 <div class="promise-item"><strong>Organize</strong><span>Use one system</span></div>
 <div class="promise-item"><strong>Scale</strong><span>After the foundation</span></div>
 </div>
-</section>
+</section><section aria-labelledby="newsletter-title" class="section alt" id="newsletter" style="padding:36px 24px;border-block:1px solid var(--l)"><div class="inner newsletter-grid"><div><div class="eyebrow">Prime Intelligence Newsletter</div><h2 class="section-title" id="newsletter-title" style="font-size:clamp(1.8rem,3vw,2.7rem);margin-bottom:10px">Stay connected. <span>Keep growing.</span></h2><p class="section-copy" style="margin:0">Practical business strategies, automation tips, AI insights and upcoming workshops.</p></div><div class="newsletter-action"><a class="btn btn-gold" href="https://api.primeview-media.com/widget/form/HxC6LgpNKZVdUJzfe1v2">Join the Newsletter</a></div></div></section>
 <section class="section">
 <div class="inner center">
 <div class="eyebrow">What We Build</div>
@@ -463,7 +197,7 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 <div class="card-grid">
 <article class="card">
 <div class="card-number">01</div>
-<h3>CRM & Automation</h3>
+<h3>CRM &amp; Automation</h3>
 <p>Customer relationship management (CRM), lead pipelines, online booking, missed-call text back, automated email and SMS follow-up, and review requests—connected so opportunities do not get lost.</p>
 <a href="https://goprimeintelligence.com/services">See CRM Services →</a>
 </article>
@@ -505,18 +239,17 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 <div>
 <div class="eyebrow">Prime Intelligence Websites</div>
 <h2 class="section-title">Your website should do more than <span>exist.</span></h2>
-<p class="section-copy" style="margin:0;">Start with a focused one-page Revenue Website for $300 setup + $150/month, or choose a larger custom website starting at a $3,600 build value. Look professional, explain what you do, capture the lead, and give the customer a clear next step.</p>
+<p class="section-copy" style="margin:0;">Choose a focused one-page website or a custom multi-page build. Present your business clearly, connect customer inquiries to your workflow, and give visitors a practical next step.</p>
 <div class="btn-row" style="margin-top:26px;">
 <a class="btn btn-gold" href="https://goprimeintelligence.com/websites">Explore Website Options</a>
-<a class="btn btn-outline" href="https://goprimeintelligence.com/pricing">View Pricing</a>
 </div>
 </div>
 <div class="feature-box">
-<div class="eyebrow">Two Ways to Start</div>
-<h3>Revenue Website or Custom Build.</h3>
-<p><strong style="color:var(--g)">Revenue Website:</strong> one-page website + simple CRM, lead capture, notifications, hosting, domain connection, and foundational SEO/AEO. No automation or AI.</p>
-<p><strong style="color:var(--g)">Custom Website:</strong> larger multi-page builds with responsive development, SEO/AEO foundations, lead capture, forms, and applicable integrations.</p>
-<a class="btn btn-outline" href="https://goprimeintelligence.com/websites">See Website Packages</a>
+<div class="eyebrow">Website approaches</div>
+<h3>Focused websites. Custom solutions.</h3>
+<p><strong>One-page website:</strong> A focused online presence with lead capture, hosting, domain connection and foundational search optimization. Scope and integrations are agreed before implementation.</p>
+<p><strong>Custom website:</strong> Responsive multi-page development with search optimization, lead capture and appropriate integrations based on business needs.</p>
+<a class="btn btn-outline" href="https://goprimeintelligence.com/websites">Explore Website Services</a>
 </div>
 </div>
 </section>
@@ -534,52 +267,20 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 <div class="feature-box">
 <h3>Start with the next piece.</h3>
 <p>One form. One workflow. One calendar. One pipeline. One problem at a time. The goal is not complexity. The goal is a business you can understand, maintain, and improve.</p>
-<a class="btn btn-outline" href="https://api.primeview-media.com/widget/form/HxC6LgpNKZVdUJzfe1v2">Contact Prime Intelligence</a>
+<a class="btn btn-outline" href="#newsletter">Join the Newsletter</a>
 </div>
 </div>
 </section>
-<section class="section" id="who-we-help" aria-labelledby="pi-industries-heading">
+<section aria-labelledby="pi-industries-heading" class="section" id="who-we-help">
 <div class="inner center">
 <div class="eyebrow">Who We Help</div>
 <h2 class="section-title" id="pi-industries-heading">Business automation for <span>service-based teams.</span></h2>
-<p class="section-copy">We work with service businesses that need dependable lead handling and clearer operations—including contractors, painting companies, home-service providers and real estate professionals. Based in the Martinsburg, West Virginia area and serving businesses across the Eastern Panhandle, Northern Virginia and Maryland, with remote implementation available.</p>
+<p class="section-copy">We work with contractors, painting companies, home-service providers, local businesses and real estate professionals that need dependable lead handling and clearer operations. Based in Martinsburg, West Virginia, we serve the Eastern Panhandle, Northern Virginia, Maryland and Washington, DC, with remote implementation available.</p>
 <div class="card-grid">
 <article class="card"><div class="card-number">01</div><h3>Contractors &amp; Home Services</h3><p>Capture quote requests, organize estimates, follow up on inquiries and ask for reviews after completed jobs.</p><a href="https://goprimeintelligence.com/services">Explore Business Systems →</a></article>
 <article class="card"><div class="card-number">02</div><h3>Local Service Businesses</h3><p>Connect website forms, customer records, appointment reminders and recurring communication into a usable CRM.</p><a href="https://goprimeintelligence.com/services">Explore CRM &amp; Automation →</a></article>
 <article class="card"><div class="card-number">03</div><h3>Real Estate Professionals</h3><p>Support lead intake, appointment workflows and consistent follow-up, with dedicated training through the Five P's Realtor Playbook.</p><a href="https://goprimeintelligence.com/fiveps">Explore Five P's →</a></article>
 </div></div></section>
-<section class="funding-home" id="business-funding">
-<div class="funding-home-inner">
-<div class="funding-home-copy">
-<div class="eyebrow">Business Funding & Credit Resource</div>
-<h2 class="section-title">Strong systems help you operate. <span>Capital can help you grow.</span></h2>
-<p>Prime Intelligence focuses on the systems behind your business. When funding or business credit becomes part of the conversation, we can also connect you with a third-party business funding resource to explore potential options.</p>
-<div class="funding-points">
-<div class="funding-point">Business Funding</div>
-<div class="funding-point">Business Credit</div>
-<div class="funding-point">Fundability</div>
-<div class="funding-point">Working Capital</div>
-</div>
-<div class="btn-row">
-<a class="btn btn-gold" href="https://goprimeintelligence.com/vip">Explore Funding Resources</a>
-</div>
-</div>
-<div class="funding-panel">
-<div class="eyebrow">Funding Pre-Qualification</div>
-<h3>Start with the Business Success Scan.</h3>
-<p>Use the four-step scan to provide business information, review business status and business credit factors, and receive scan results through our funding partner's system.</p>
-<ol class="funding-steps">
-<li>Some Business Info</li>
-<li>The Business Status</li>
-<li>The Business Credit</li>
-<li>Your Scan Results</li>
-</ol>
-<a class="btn btn-outline" href="https://goprimeintelligence.com/vip">Learn More & Start the Scan →</a>
-<p class="funding-disclosure">Prime Intelligence is not a lender and does not make credit or funding decisions. Financing and approvals are subject to applicable provider or lender requirements and underwriting. Prime Intelligence may receive referral compensation.</p>
-</div>
-</div>
-</section>
-<br>
 <section class="section">
 <div class="inner aria-grid">
 <div class="feature-box">
@@ -589,7 +290,6 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 <div class="btn-row">
 <a class="btn btn-gold" href="tel:+15718372665">Call Aria • 571-837-2665</a>
 <a class="btn btn-outline" href="https://goprimeintelligence.com/aria">Meet Aria</a>
-<a class="btn btn-outline" href="https://goprimeintelligence.com/pricing">View Pricing</a>
 </div>
 </div>
 <div>
@@ -620,16 +320,46 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 </div>
 </div>
 <div>
-<a href="https://goprimeintelligence.com/fiveps" aria-label="Explore The Five P's Realtor Playbook">
-<img class="fiveps-home-cover" src="https://assets.cdn.filesafe.space/gavTC8aLScC5GLrOFxgO/media/6ab656da1f3be2be1bab48cc.png" alt="The Five P's Realtor Playbook by Juwan Davis">
+<a aria-label="Explore The Five P's Realtor Playbook" href="https://goprimeintelligence.com/fiveps">
+<img alt="The Five P's Realtor Playbook by Juwan Davis" class="fiveps-home-cover" decoding="async" loading="lazy" src="https://assets.cdn.filesafe.space/gavTC8aLScC5GLrOFxgO/media/6ab656da1f3be2be1bab48cc.png"/>
 </a>
+</div>
+</div>
+</section><section class="funding-home" id="business-funding">
+<div class="funding-home-inner">
+<div class="funding-home-copy">
+<div class="eyebrow">Business Funding &amp; Credit Resource</div>
+<h2 class="section-title">Strong systems help you operate. <span>Capital can help you grow.</span></h2>
+<p>Prime Intelligence focuses on the systems behind your business. When funding or business credit becomes part of the conversation, we can also connect you with a third-party business funding resource to explore potential options.</p>
+<div class="funding-points">
+<div class="funding-point">Business Funding</div>
+<div class="funding-point">Business Credit</div>
+<div class="funding-point">Fundability</div>
+<div class="funding-point">Working Capital</div>
+</div>
+<div class="btn-row">
+<a class="btn btn-gold" href="https://goprimeintelligence.com/vip">Explore Funding Resources</a>
+</div>
+</div>
+<div class="funding-panel">
+<div class="eyebrow">Funding Pre-Qualification</div>
+<h3>Start with the Business Success Scan.</h3>
+<p>Use the four-step scan to provide business information, review business status and business credit factors, and receive scan results through our funding partner's system.</p>
+<ol class="funding-steps">
+<li>Some Business Info</li>
+<li>The Business Status</li>
+<li>The Business Credit</li>
+<li>Your Scan Results</li>
+</ol>
+<a class="btn btn-outline" href="https://goprimeintelligence.com/vip">Learn More &amp; Start the Scan →</a>
+<p class="funding-disclosure">Prime Intelligence is not a lender and does not make credit or funding decisions. Financing and approvals are subject to applicable provider or lender requirements and underwriting. Prime Intelligence may receive referral compensation.</p>
 </div>
 </div>
 </section>
 <section class="section alt" id="about">
 <div class="inner about-grid">
 <div class="about-photo">
-<img src="https://assets.cdn.filesafe.space/gavTC8aLScC5GLrOFxgO/media/6aa8640103687f733ebc24ee.jpg" alt="Juwan Davis, founder of Prime Intelligence">
+<img alt="Juwan Davis, founder of Prime Intelligence" decoding="async" loading="lazy" src="https://assets.cdn.filesafe.space/gavTC8aLScC5GLrOFxgO/media/6aa8640103687f733ebc24ee.jpg"/>
 </div>
 <div class="about-copy">
 <div class="eyebrow">About Juwan Davis</div>
@@ -641,52 +371,48 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 </div>
 </div>
 </section>
-
 <section class="juwan-connect-home" id="juwan-connect">
-  <div class="juwan-connect-inner">
-    <div class="juwan-connect-copy">
-      <div class="eyebrow">Beyond Prime Intelligence</div>
-      <h2 class="section-title">Stay connected to the <span>entire network.</span></h2>
-      <p>Prime Intelligence is one part of what Juwan Davis is building. Juwan Davis Connect brings together business, media, education, events, collaborations, trusted partners, and opportunities across the broader network.</p>
-      <p>If you want to stay connected beyond CRM, automation, websites, and AI, this is the place to start.</p>
-      <div class="btn-row" style="margin-top:26px;">
-        <a class="btn btn-gold" href="https://juwandavisphotography.com/connect">Visit Juwan Davis Connect</a>
-      </div>
-    </div>
-    <div class="juwan-connect-panel">
-      <div class="eyebrow">Juwan Davis Connect</div>
-      <h3>One connection. Multiple lanes.</h3>
-      <p>Connect with Juwan and explore the people, businesses, resources, and projects connected across his professional network.</p>
-      <ul class="juwan-connect-list">
-        <li>Business &amp; Professional Connections</li>
-        <li>Media &amp; Creative Services</li>
-        <li>Education &amp; Training</li>
-        <li>Events &amp; Collaborations</li>
-        <li>Proud Partners &amp; Trusted Resources</li>
-      </ul>
-      <a class="btn btn-outline" href="https://juwandavisphotography.com/connect">Explore the Network →</a>
-    </div>
-  </div>
+<div class="juwan-connect-inner">
+<div class="juwan-connect-copy">
+<div class="eyebrow">Beyond Prime Intelligence</div>
+<h2 class="section-title">Stay connected to the <span>entire network.</span></h2>
+<p>Prime Intelligence is one part of what Juwan Davis is building. Juwan Davis Connect brings together business, media, education, events, collaborations, trusted partners, and opportunities across the broader network.</p>
+<p>If you want to stay connected beyond CRM, automation, websites, and AI, this is the place to start.</p>
+<div class="btn-row" style="margin-top:26px;">
+<a class="btn btn-gold" href="https://juwandavisphotography.com/connect">Visit Juwan Davis Connect</a>
+</div>
+</div>
+<div class="juwan-connect-panel">
+<div class="eyebrow">Juwan Davis Connect</div>
+<h3>One connection. Multiple lanes.</h3>
+<p>Connect with Juwan and explore the people, businesses, resources, and projects connected across his professional network.</p>
+<ul class="juwan-connect-list">
+<li>Business &amp; Professional Connections</li>
+<li>Media &amp; Creative Services</li>
+<li>Education &amp; Training</li>
+<li>Events &amp; Collaborations</li>
+<li>Proud Partners &amp; Trusted Resources</li>
+</ul>
+<a class="btn btn-outline" href="https://juwandavisphotography.com/connect">Explore the Network →</a>
+</div>
+</div>
 </section>
-
 <section class="final-cta">
 <div class="eyebrow">Ready for Connected Business Systems?</div>
 <h2>Make your CRM, automation and AI <span>work together.</span></h2>
 <p>Start with a practical systems audit. Identify gaps in lead capture, customer follow-up, scheduling and AI readiness—then prioritize the workflows worth building first.</p>
 <div class="btn-row" style="justify-content:center;">
 <a class="btn btn-gold" href="https://api.primeview-media.com/widget/survey/vYqQxRaoPtBktnI50FiI">Start the Audit</a>
-<a class="btn btn-outline" href="https://goprimeintelligence.com/pricing">View Pricing</a>
-</div>
+<a class="btn btn-outline" href="https://goprimeintelligence.com/contact">Contact Us</a></div>
 </section>
-<footer>
-<div class="brand">Prime <span>Intelligence</span></div>
+</main><footer>
+<div class="brand"><img alt="Prime Intelligence" src="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png"/></div>
 <ul class="footer-links">
 <li><a href="https://goprimeintelligence.com/services">Services</a></li>
 <li><a href="https://goprimeintelligence.com/websites">Websites</a></li>
 <li><a href="https://goprimeintelligence.com/sysb4scale">Systems Before Scale</a></li>
 <li><a href="https://goprimeintelligence.com/aria">Aria</a></li>
 <li><a href="https://goprimeintelligence.com/avatar">Avatar</a></li>
-<li><a href="https://goprimeintelligence.com/pricing">Pricing</a></li>
 <li><a href="https://goprimeintelligence.com/vip">Funding</a></li>
 <li><a href="https://goprimeintelligence.com/fiveps">Five P's</a></li>
 <li><a href="https://primeview-media.com">Prime View Media</a></li>
@@ -694,73 +420,9 @@ nav.nav-scrolled{background:rgba(0,0,0,.96);box-shadow:0 12px 36px rgba(0,0,0,.2
 <li><a href="https://goprimeintelligence.com/serviceagreement">Service Agreement</a></li>
 <li><a href="https://goprimeintelligence.com/privacy-policy">Privacy</a></li>
 <li><a href="https://goprimeintelligence.com/terms-of-service/">Terms</a></li>
-</ul>
+<li><a href="/#newsletter">Newsletter</a></li><li><a href="https://goprimeintelligence.com/contact">Contact</a></li></ul>
 <div class="footer-copy">© Prime Intelligence</div>
 </footer>
-<script>
-document.querySelectorAll('.nav-links a').forEach(a=>{
-a.addEventListener('click',()=>document.querySelector('.nav-links').classList.remove('open'));
-});
-</script>
-<script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a96bae0022028b919f5ab64"></script>
-<script>
-(function(){
-  const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const nav=document.querySelector('nav');
-  const updateNav=()=>nav&&nav.classList.toggle('nav-scrolled',window.scrollY>24);
-  updateNav(); window.addEventListener('scroll',updateNav,{passive:true});
-  const selectors=['.section > .inner','.funding-home-inner','.fiveps-home-inner','.final-cta','.promise-grid'];
-  document.querySelectorAll(selectors.join(',')).forEach((el,i)=>{el.classList.add('reveal'); if(i%2) el.classList.add('reveal-left');});
-  document.querySelectorAll('.card-grid,.promise-grid,.funding-points,.fiveps-badges').forEach(el=>el.classList.add('stagger'));
-  document.querySelectorAll('.systems-grid,.aria-grid,.about-grid').forEach(grid=>{[...grid.children].forEach((el,i)=>{el.classList.add('reveal',i%2?'reveal-right':'reveal-left')})});
-  if(reduce){document.querySelectorAll('.reveal,.stagger').forEach(el=>el.classList.add('is-visible'));return;}
-  const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target)}}),{threshold:.13,rootMargin:'0px 0px -5% 0px'});
-  document.querySelectorAll('.reveal,.stagger').forEach(el=>io.observe(el));
-  const cover=document.querySelector('.fiveps-home-cover');
-  let ticking=false;
-  const motion=()=>{if(cover){const r=cover.getBoundingClientRect();const center=r.top+r.height/2-window.innerHeight/2;const y=Math.max(-12,Math.min(12,-center*.025));cover.style.transform=`translateY(${y}px) rotate(${y*.08}deg)`;} ticking=false;};
-  window.addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(motion);ticking=true}},{passive:true}); motion();
-  window.addEventListener('pointermove',e=>{document.documentElement.style.setProperty('--mx',(e.clientX/window.innerWidth*100)+'%');document.documentElement.style.setProperty('--my',(e.clientY/window.innerHeight*100)+'%')},{passive:true});
-})();
-</script>
-<script id="prime-home-motion-v2-js">
-(function primeInitMotion(){
-  const reveal=(el,dir)=>{
-    if(!el)return;
-    el.classList.add("pi2-reveal");
-    if(dir)el.classList.add(dir);
-  };
-
-  const promise=document.querySelector(".promise-grid");
-  if(promise) promise.classList.add("pi2-stagger");
-
-  const cards=document.querySelector(".card-grid");
-  if(cards) cards.classList.add("pi2-stagger");
-
-  document.querySelectorAll(".section .inner.center").forEach(el=>reveal(el));
-  document.querySelectorAll(".systems-grid,.aria-grid,.about-grid,.funding-home-inner,.fiveps-home-inner,.ce-grid").forEach(grid=>{
-    [...grid.children].forEach((el,i)=>reveal(el,i%2===0?"pi2-left":"pi2-right"));
-  });
-
-  document.querySelectorAll(".funding-points,.fiveps-badges").forEach(el=>el.classList.add("pi2-stagger"));
-  document.querySelectorAll(".final-cta > *").forEach(el=>reveal(el,"pi2-scale"));
-
-  const observed=[...document.querySelectorAll(".pi2-reveal,.pi2-stagger")];
-  if("IntersectionObserver" in window){
-    const io=new IntersectionObserver(entries=>{
-      entries.forEach(entry=>{
-        if(entry.isIntersecting){
-          entry.target.classList.add("pi2-visible");
-          io.unobserve(entry.target);
-        }
-      });
-    },{threshold:.12,rootMargin:"0px 0px -55px 0px"});
-    observed.forEach(el=>io.observe(el));
-  }else{
-    observed.forEach(el=>el.classList.add("pi2-visible"));
-  }
-})();
-</script>
-
-</body>
+<script data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a96bae0022028b919f5ab64" src="https://widgets.leadconnectorhq.com/loader.js"></script>
+<script>(()=>{const toggle=document.querySelector('.mobile-toggle'), menu=document.querySelector('.nav-links'); const close=()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');menu.querySelectorAll('details').forEach(d=>d.open=false)};toggle.addEventListener('click',()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.addEventListener('click',e=>{if(!e.target.closest('nav'))close()});menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));})();</script></body>
 </html>
