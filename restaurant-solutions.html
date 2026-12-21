@@ -1,0 +1,946 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Restaurant Business Solutions | Prime Intelligence</title>
+
+<meta name="description" content="Prime Intelligence helps independent restaurants, pizzerias, food trucks and catering businesses improve direct ordering, customer retention, loyalty, reservations and everyday operations. Based in Martinsburg, WV.">
+
+<link rel="canonical" href="https://goprimeintelligence.com/restaurant-solutions">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#080808">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Restaurant Business Solutions | Prime Intelligence">
+<meta property="og:description" content="Your restaurant. Your customers. Your revenue. Explore connected restaurant business solutions.">
+<meta property="og:url" content="https://goprimeintelligence.com/restaurant-solutions">
+<meta property="og:image" content="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Restaurant Business Solutions | Prime Intelligence">
+<meta name="twitter:description" content="Direct ordering, customer loyalty, reservations and connected restaurant business solutions.">
+<meta name="twitter:image" content="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+:root {
+  --gold:#C9A876;
+  --black:#080808;
+  --panel:#151515;
+  --muted:#bcbcbc;
+  --border:rgba(201,168,118,.25);
+}
+
+* { box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  margin:0;
+  background:var(--black);
+  color:#fff;
+  font-family:Montserrat,Arial,sans-serif;
+  line-height:1.7;
+}
+
+a { color:inherit; }
+
+.call-button {
+  position:fixed;
+  top:16px;
+  left:16px;
+  z-index:1000;
+  padding:10px 16px;
+  background:#111;
+  border:1px solid var(--gold);
+  color:var(--gold);
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
+  border-radius:4px;
+}
+
+.hero {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  min-height:90vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:100px 24px 70px;
+  text-align:center;
+}
+
+.hero-video {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  z-index:-2;
+}
+
+.hero::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    180deg,
+    rgba(0,0,0,.78),
+    rgba(0,0,0,.82)
+  );
+  z-index:-1;
+}
+
+.container {
+  max-width:1120px;
+  width:100%;
+  margin:auto;
+}
+
+.logo {
+  display:block;
+  width:240px;
+  max-width:80%;
+  margin:0 auto 30px;
+}
+
+.eyebrow {
+  color:var(--gold);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  margin-bottom:20px;
+}
+
+h1,h2,h3 {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  line-height:1.1;
+}
+
+h1 {
+  font-size:clamp(3.2rem,7vw,6.5rem);
+  margin:0 0 24px;
+}
+
+h1 span,h2 span {
+  color:var(--gold);
+}
+
+h2 {
+  font-size:clamp(2.2rem,4vw,3.8rem);
+  margin:0 0 20px;
+}
+
+.description {
+  max-width:760px;
+  margin:0 auto 24px;
+  color:var(--muted);
+}
+
+.hero .description {
+  color:#e5e5e5;
+}
+
+.buttons {
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px;
+}
+
+.btn {
+  display:inline-block;
+  padding:14px 24px;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:1px;
+  transition:background .2s,color .2s;
+}
+
+.btn-gold {
+  background:var(--gold);
+  color:#080808;
+}
+
+.btn-outline {
+  border:1px solid var(--gold);
+  color:var(--gold);
+}
+
+.btn-outline:hover {
+  background:var(--gold);
+  color:#080808;
+}
+
+.section {
+  padding:80px 24px;
+  border-top:1px solid var(--border);
+  text-align:center;
+}
+
+.alt { background:#0d0d0d; }
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  margin-top:35px;
+}
+
+.card {
+  text-align:left;
+  padding:28px;
+  border:1px solid var(--border);
+  background:var(--panel);
+}
+
+.card h3 {
+  font-size:1.85rem;
+  color:var(--gold);
+  margin:0 0 12px;
+}
+
+.card p {
+  color:var(--muted);
+  font-size:14px;
+  margin:0;
+}
+
+.demo-grid {
+  display:grid;
+  grid-template-columns:minmax(0,340px) minmax(0,1fr);
+  align-items:center;
+  gap:55px;
+  text-align:left;
+}
+
+.demo-video {
+  display:block;
+  width:100%;
+  aspect-ratio:9/16;
+  object-fit:contain;
+  background:#000;
+  border:1px solid var(--border);
+}
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+  margin-top:30px;
+}
+
+.gallery img {
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border:1px solid var(--border);
+}
+
+.price-grid {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+  margin-top:35px;
+}
+
+.price-card {
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:26px 18px;
+  text-align:left;
+}
+
+.price-card h3 {
+  font-size:1.8rem;
+  margin:0 0 15px;
+}
+
+.price {
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-weight:700;
+  font-size:2.7rem;
+  color:var(--gold);
+}
+
+.price small {
+  font-family:Montserrat,Arial,sans-serif;
+  font-size:11px;
+  color:var(--muted);
+}
+
+.price-card p {
+  font-size:13px;
+  color:var(--muted);
+}
+
+.revenue {
+  padding-top:15px;
+  margin-top:15px;
+  border-top:1px solid var(--border);
+}
+
+.revenue strong {
+  display:block;
+  color:var(--gold);
+  font-size:20px;
+}
+
+.note {
+  font-size:12px;
+  color:var(--muted);
+  max-width:800px;
+  margin:24px auto 0;
+}
+
+.status {
+  display:inline-block;
+  color:var(--gold);
+  border:1px solid var(--border);
+  padding:8px 16px;
+  font-size:11px;
+  letter-spacing:1.5px;
+  margin-bottom:24px;
+}
+
+.faq {
+  max-width:850px;
+  margin:30px auto 0;
+  text-align:left;
+}
+
+.faq details {
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:18px 22px;
+  margin-bottom:10px;
+}
+
+.faq summary {
+  cursor:pointer;
+  font-weight:600;
+  font-size:14px;
+}
+
+.faq summary::marker {
+  color:var(--gold);
+}
+
+.faq p {
+  color:var(--muted);
+  font-size:14px;
+  margin:14px 0 0;
+}
+
+footer {
+  padding:32px 24px;
+  text-align:center;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  font-size:12px;
+}
+
+footer a {
+  display:inline-block;
+  color:var(--gold);
+  margin:4px 8px;
+}
+
+a:focus-visible,summary:focus-visible {
+  outline:2px solid var(--gold);
+  outline-offset:4px;
+}
+
+@media(max-width:950px) {
+  .price-grid,.grid {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .demo-grid {
+    gap:25px;
+  }
+}
+
+@media(max-width:650px) {
+  .grid,.price-grid,.demo-grid {
+    grid-template-columns:minmax(0,1fr);
+  }
+  .gallery {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .demo-video {
+    max-width:300px;
+    margin:auto;
+  }
+  .buttons { flex-direction:column; }
+  .btn { text-align:center; }
+  .section { padding:55px 20px; }
+  .hero { min-height:80vh; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto; }
+  .hero-video { display:none; }
+  .btn { transition:none; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://goprimeintelligence.com/#organization",
+      "name":"Prime Intelligence",
+      "url":"https://goprimeintelligence.com/",
+      "logo":"https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png",
+      "founder":{
+        "@type":"Person",
+        "name":"Juwan Davis"
+      }
+    },
+    {
+      "@type":"WebPage",
+      "@id":"https://goprimeintelligence.com/restaurant-solutions#webpage",
+      "url":"https://goprimeintelligence.com/restaurant-solutions",
+      "name":"Restaurant Business Solutions | Prime Intelligence",
+      "description":"Connected business solutions for independent restaurants, including direct ordering, customer loyalty, reservations and customer retention.",
+      "publisher":{
+        "@id":"https://goprimeintelligence.com/#organization"
+      },
+      "mainEntity":{
+        "@id":"https://goprimeintelligence.com/restaurant-solutions#service"
+      }
+    },
+    {
+      "@type":"Service",
+      "@id":"https://goprimeintelligence.com/restaurant-solutions#service",
+      "name":"Restaurant Business Solutions",
+      "serviceType":"Restaurant business systems and marketing",
+      "provider":{
+        "@id":"https://goprimeintelligence.com/#organization"
+      },
+      "areaServed":[
+        "Martinsburg, West Virginia",
+        "Eastern Panhandle of West Virginia",
+        "Northern Virginia",
+        "Maryland",
+        "Washington, DC"
+      ],
+      "audience":{
+        "@type":"BusinessAudience",
+        "audienceType":"Independent restaurants, pizzerias, food trucks and catering businesses"
+      }
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://goprimeintelligence.com/restaurant-solutions#faq",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"What does Prime Intelligence offer restaurants?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Prime Intelligence offers connected restaurant business solutions designed around direct online ordering, reservations, customer loyalty, retention, marketing and customer assistance."
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"Do I need to replace my restaurant website?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Not necessarily. In many cases, your existing website can connect visitors to a dedicated restaurant ordering experience."
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"How much do restaurant business solutions cost?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Essentials is $297 per month, Growth is $497 per month, Intelligence is $797 per month, and fully managed solutions start at $1,400 per month. Setup fees and applicable usage charges are separate. Online enrollment is being finalized."
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"Does Prime Intelligence provide restaurant photography?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Yes. Professional food photography, restaurant photography, promotional videos and short-form marketing content are available as separately scoped services."
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"How is customer support provided?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Standard technical support is provided through designated email and support ticket channels. Routine restaurant operations remain the customer's responsibility unless separately contracted."
+          }
+        },
+        {
+          "@type":"Question",
+          "name":"Can I experience the restaurant system before purchasing?",
+          "acceptedAnswer":{
+            "@type":"Answer",
+            "text":"Yes. The Copper Table is an interactive restaurant business system demonstration. It is not an operating restaurant, and its food orders and table reservations are simulated."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<a class="call-button" href="tel:+15718372665">
+  &#9742; CALL US
+</a>
+
+<main>
+
+<section class="hero">
+
+  <video class="hero-video" autoplay muted loop playsinline
+    preload="metadata" aria-hidden="true" tabindex="-1"
+    src="https://files.leadconnectorhq.com/file/6b275ee8b5461a1d58cdc28f/animated-storefront-sign-hero-6-1.mp4">
+  </video>
+
+  <div class="container">
+
+    <a href="https://goprimeintelligence.com/">
+      <img class="logo"
+        src="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png"
+        alt="Prime Intelligence">
+    </a>
+
+    <div class="eyebrow">Restaurant Business Solutions</div>
+
+    <h1>
+      Your Restaurant.<br>
+      <span>Your Customers. Your Revenue.</span>
+    </h1>
+
+    <p class="description">
+      Take greater control of your online ordering,
+      build lasting customer relationships and
+      simplify everyday restaurant operations.
+    </p>
+
+    <p class="description">
+      Business first. Technology behind the scenes.
+    </p>
+
+    <div class="buttons">
+      <a class="btn btn-gold"
+        href="https://localpab.com/thecoppertable/technology">
+        Explore Restaurant Solutions
+      </a>
+
+      <a class="btn btn-outline"
+        href="https://api.primeview-media.com/widget/bookings/aria-prime-intelligencexuhcozeiybpb">
+        Book a Consultation
+      </a>
+    </div>
+
+    <p class="note">
+      Background imagery features our fictional
+      Copper Table restaurant demonstration.
+    </p>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="eyebrow">Business First</div>
+
+    <h2>Built for Restaurants. <span>Designed for Growth.</span></h2>
+
+    <p class="description">
+      We focus on the everyday challenges independent
+      restaurants face, from managing orders and
+      retaining customers to handling inquiries and
+      promoting the business.
+    </p>
+
+    <div class="grid">
+
+      <article class="card">
+        <h3>Direct Online Ordering</h3>
+        <p>Give customers a convenient way to order
+        directly from your restaurant and reduce
+        dependence on commission-based ordering
+        platforms.</p>
+      </article>
+
+      <article class="card">
+        <h3>Digital Customer Loyalty</h3>
+        <p>Give customers reasons to return through
+        digital membership cards, purchase rewards,
+        birthday incentives and referral opportunities.</p>
+      </article>
+
+      <article class="card">
+        <h3>Table Reservations</h3>
+        <p>Simplify restaurant reservations and
+        customer confirmations while helping your
+        team manage seating availability.</p>
+      </article>
+
+      <article class="card">
+        <h3>Customer Retention</h3>
+        <p>Develop stronger customer relationships
+        through relevant follow-up, rewards and
+        repeat-purchase opportunities.</p>
+      </article>
+
+      <article class="card">
+        <h3>Customer Assistance</h3>
+        <p>Help customers find information, explore
+        your menu and reach the appropriate ordering
+        or reservation experience.</p>
+      </article>
+
+      <article class="card">
+        <h3>Connected Marketing</h3>
+        <p>Organize customer communications,
+        social media content, reputation management
+        and promotional campaigns.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container demo-grid">
+
+    <video class="demo-video" controls playsinline
+      preload="none"
+      src="https://files.leadconnectorhq.com/file/6b28b92a4654d87179277609/video-01-built-for-busy-restaurants-1080p.mp4">
+    </video>
+
+    <div>
+
+      <div class="eyebrow">Don't Just Read About It</div>
+
+      <h2>Experience <span>The Copper Table.</span></h2>
+
+      <p class="description">
+        We created an interactive restaurant
+        demonstration so business owners can explore
+        the customer experience before making a decision.
+      </p>
+
+      <p class="description">
+        Browse the menu, explore online ordering,
+        experience table reservations and discover
+        how digital loyalty programs can help build
+        stronger customer relationships.
+      </p>
+
+      <p class="description">
+        Our complete solutions presentation includes
+        14 educational videos, interactive calculators
+        and demonstrations of the connected system.
+      </p>
+
+      <div class="buttons" style="justify-content:flex-start">
+
+        <a class="btn btn-gold"
+          href="https://localpab.com/thecoppertable/technology">
+          Explore the Solutions
+        </a>
+
+        <a class="btn btn-outline"
+          href="https://localpab.com/thecoppertable">
+          Visit the Demo Restaurant
+        </a>
+
+      </div>
+
+      <p class="note">
+        The Copper Table is not an operating restaurant.
+        Orders and reservations are simulated.
+        Please do not submit real payment information.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="container">
+
+    <div class="eyebrow">Restaurant Solutions</div>
+
+    <h2>Choose the Right <span>Business Investment.</span></h2>
+
+    <div class="status">ONLINE ENROLLMENT COMING SOON</div>
+
+    <p class="description">
+      Our restaurant packages are designed to support
+      different operational needs, business sizes
+      and marketing objectives.
+    </p>
+
+    <div class="price-grid">
+
+      <article class="price-card">
+        <h3>Essentials</h3>
+        <div class="price">$297 <small>/mo</small></div>
+        <p>$500 one-time setup</p>
+        <p>Direct ordering, reservations, digital
+        loyalty and foundational business systems.</p>
+        <div class="revenue">
+          <p>Recommended monthly revenue</p>
+          <strong>$10,000+</strong>
+        </div>
+      </article>
+
+      <article class="price-card">
+        <h3>Growth</h3>
+        <div class="price">$497 <small>/mo</small></div>
+        <p>$850 one-time setup</p>
+        <p>Essentials plus self-service marketing,
+        social planning and customer retention tools.</p>
+        <div class="revenue">
+          <p>Recommended monthly revenue</p>
+          <strong>$20,000+</strong>
+        </div>
+      </article>
+
+      <article class="price-card">
+        <h3>Intelligence</h3>
+        <div class="price">$797 <small>/mo</small></div>
+        <p>$1,350 one-time setup</p>
+        <p>Growth plus intelligent customer assistance
+        and virtual receptionist configuration.</p>
+        <div class="revenue">
+          <p>Recommended monthly revenue</p>
+          <strong>$30,000+</strong>
+        </div>
+      </article>
+
+      <article class="price-card">
+        <h3>Fully Managed</h3>
+        <div class="price">$1,400+ <small>/mo</small></div>
+        <p>Custom implementation fee</p>
+        <p>Hands-on marketing strategy, promotional
+        campaigns and managed customer reactivation.</p>
+        <div class="revenue">
+          <p>Recommended monthly revenue</p>
+          <strong>$50,000+</strong>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="note">
+      Revenue guidelines refer to approximate total
+      monthly restaurant revenue and are recommendations,
+      not eligibility requirements. Setup pricing applies
+      to standard single-location implementations.
+      Processing, messaging, AI usage and applicable
+      third-party charges are separate. Final service
+      scope is established in the service agreement.
+    </p>
+
+    <div class="buttons">
+      <a class="btn btn-gold"
+        href="https://api.primeview-media.com/widget/bookings/aria-prime-intelligencexuhcozeiybpb">
+        Discuss Your Restaurant
+      </a>
+
+      <a class="btn btn-outline"
+        href="https://localpab.com/thecoppertable/technology">
+        Explore All Solutions
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+
+    <div class="eyebrow">The Professional Photography Advantage</div>
+
+    <h2>Great Food Deserves <span>Great Visuals.</span></h2>
+
+    <p class="description">
+      Prime Intelligence brings together business
+      systems and professional media production.
+      Showcase your actual food, restaurant and team
+      through original photography and video.
+    </p>
+
+    <div class="gallery">
+
+      <img loading="lazy" decoding="async"
+        alt="Professional food photography of a plated steak entree"
+        src="https://files.leadconnectorhq.com/file/6b274db14654d87179f80ddc/bistro-steak-entree.jpg">
+
+      <img loading="lazy" decoding="async"
+        alt="Professional lobster entree photography"
+        src="https://files.leadconnectorhq.com/file/6b274db12bf66533595d8f84/signature-artisan-grilled-lobster.jpg">
+
+      <img loading="lazy" decoding="async"
+        alt="Mediterranean grazing platter food photography"
+        src="https://files.leadconnectorhq.com/file/6b274db70fa10ffa2ce4597e/mediterranean-grazing-platter.jpg">
+
+      <img loading="lazy" decoding="async"
+        alt="Salmon and clams restaurant menu photography"
+        src="https://files.leadconnectorhq.com/file/6b274db24654d87179f80df8/chef-s-signature-salmon-and-clams.jpg">
+
+      <img loading="lazy" decoding="async"
+        alt="Artisan charcuterie board photography"
+        src="https://files.leadconnectorhq.com/file/6b274daf2bf66533595d8f57/artisan-charcuterie-board.jpg">
+
+      <img loading="lazy" decoding="async"
+        alt="Restaurant dessert sampler photography"
+        src="https://files.leadconnectorhq.com/file/6b274db42bf66533595d8ff8/dessert-chefs-sampler.jpg">
+
+    </div>
+
+    <p class="note">
+      Portfolio imagery supplied by Juwan Davis.
+      Professional media production is separately quoted.
+    </p>
+
+    <div class="buttons">
+      <a class="btn btn-outline"
+        href="https://juwandavisphotography.com">
+        Explore Professional Photography
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <div class="eyebrow">Frequently Asked Questions</div>
+
+    <h2>Let's Answer <span>Your Questions.</span></h2>
+
+    <div class="faq" id="faq">
+
+      <details>
+        <summary>What does Prime Intelligence offer restaurants?</summary>
+        <p>Prime Intelligence offers connected restaurant
+        business solutions designed around direct online
+        ordering, reservations, customer loyalty,
+        retention, marketing and customer assistance.</p>
+      </details>
+
+      <details>
+        <summary>Do I need to replace my restaurant website?</summary>
+        <p>Not necessarily. In many cases, your existing
+        website can connect visitors to a dedicated
+        restaurant ordering experience.</p>
+      </details>
+
+      <details>
+        <summary>How much do restaurant business solutions cost?</summary>
+        <p>Essentials is $297 per month, Growth is $497
+        per month, Intelligence is $797 per month,
+        and fully managed solutions start at $1,400
+        per month. Setup fees and applicable usage
+        charges are separate. Online enrollment is
+        being finalized.</p>
+      </details>
+
+      <details>
+        <summary>Does Prime Intelligence provide restaurant photography?</summary>
+        <p>Yes. Professional food photography,
+        restaurant photography, promotional videos
+        and short-form marketing content are available
+        as separately scoped services.</p>
+      </details>
+
+      <details>
+        <summary>How is customer support provided?</summary>
+        <p>Standard technical support is provided
+        through designated email and support ticket
+        channels. Routine restaurant operations
+        remain the customer's responsibility unless
+        separately contracted.</p>
+      </details>
+
+      <details>
+        <summary>Can I experience the restaurant system before purchasing?</summary>
+        <p>Yes. The Copper Table is an interactive
+        restaurant business system demonstration.
+        It is not an operating restaurant, and its
+        food orders and table reservations are simulated.</p>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+
+    <div class="eyebrow">Let's Talk Business</div>
+
+    <h2>Better Systems.<br><span>Stronger Restaurants.</span></h2>
+
+    <p class="description">
+      Whether you operate a bistro, pizzeria, food
+      truck, takeout restaurant or catering business,
+      let's discuss the systems that make sense
+      for your business.
+    </p>
+
+    <p class="description">
+      Based in Martinsburg, West Virginia, serving
+      the Eastern Panhandle, Northern Virginia,
+      Maryland and Washington, DC.
+      Remote implementation is available.
+    </p>
+
+    <div class="buttons">
+      <a class="btn btn-gold"
+        href="https://api.primeview-media.com/widget/bookings/aria-prime-intelligencexuhcozeiybpb">
+        Book a Complimentary Consultation
+      </a>
+
+      <a class="btn btn-outline"
+        href="https://goprimeintelligence.com/">
+        Return to Homepage
+      </a>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>&copy; Prime Intelligence</p>
+
+  <a href="https://goprimeintelligence.com/">Home</a>
+  <a href="https://goprimeintelligence.com/contractor-solutions">Field Services</a>
+  <a href="https://goprimeintelligence.com/analyzer">Website Health Check</a>
+  <a href="https://goprimeintelligence.com/privacy-policy">Privacy</a>
+  <a href="https://goprimeintelligence.com/terms-of-service/">Terms</a>
+  <a href="tel:+15718372665">Call Us</a>
+</footer>
+
+</body>
+</html>
