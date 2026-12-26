@@ -60,29 +60,18 @@
 }
 </style>
 
+<style id="pi-master-shared">@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+nav#pi-master{position:sticky;inset:auto;top:0;display:block;z-index:1000;background:#080808;border-bottom:1px solid rgba(201,168,118,.25);padding:0 24px;backdrop-filter:none;box-shadow:none}#pi-master .nav-inner{width:100%;max-width:1320px;margin:auto;padding:0;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:12px}#pi-master .brand, #pi-footer .brand{display:flex;align-items:center;flex-shrink:0;text-decoration:none}#pi-master .brand img,#pi-footer .brand img{display:block;width:220px;height:60px;object-fit:contain;object-position:left center}#pi-master .nav-links,#pi-master .nav-group ul,#pi-footer .footer-links{list-style:none;margin:0;padding:0}#pi-master .nav-links{display:flex;align-items:center;gap:12px;max-width:100%}#pi-master .nav-links a,#pi-master .nav-links summary{font:600 .65rem/1.65 Montserrat,Arial,sans-serif;letter-spacing:.025em;text-transform:uppercase;text-decoration:none;cursor:pointer;color:#ddd;white-space:nowrap}#pi-master .nav-links a:hover,#pi-master .nav-links summary:hover,#pi-master .nav-links a[aria-current=page]{color:#C9A876}#pi-master .nav-group{position:relative}#pi-master .nav-group ul{position:absolute;min-width:200px;top:100%;left:0;background:#151515;border:1px solid rgba(201,168,118,.25);padding:8px}#pi-master .nav-group ul a{display:block;padding:10px}#pi-master .nav-cta{background:#C9A876;color:#000!important;padding:12px 17px;display:inline-block}#pi-master .mobile-toggle{display:none;color:#C9A876;background:transparent;border:1px solid rgba(201,168,118,.25);padding:10px 14px;font:inherit;cursor:pointer}#pi-footer{padding:32px 24px;border-top:1px solid rgba(201,168,118,.25);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}#pi-footer .footer-links{display:flex;flex-wrap:wrap;gap:14px;max-width:780px}#pi-footer .footer-links a,#pi-footer .footer-copy{font:400 .72rem/1.65 Montserrat,Arial,sans-serif;color:#bcbcbc;text-decoration:none;text-transform:none;letter-spacing:normal}#pi-footer .footer-links a:hover{color:#C9A876}@media(max-width:1200px){#pi-master .mobile-toggle{display:block}#pi-master .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#080808;padding:12px 24px;max-height:calc(100dvh - 76px);overflow:auto;border-bottom:1px solid rgba(201,168,118,.25)}#pi-master .nav-links.open{display:block}#pi-master .nav-links>li>a,#pi-master .nav-links summary{display:block;padding:12px 0}#pi-master .nav-group ul{position:static;border:0;padding:0 0 0 14px}#pi-master .nav-cta{text-align:center}#pi-master .brand img{width:185px}}@media(max-width:760px){#pi-master .brand img,#pi-footer .brand img{width:165px;height:56px}#pi-master .nav-inner{min-height:68px}}
+.hero{padding-top:76px!important}@media(max-width:900px){.hero{padding-top:48px!important}}#pi-master .nav-links .nav-group summary{list-style-position:inside}#pi-master a:focus-visible,#pi-master button:focus-visible,#pi-master summary:focus-visible,#pi-footer a:focus-visible{outline:2px solid #C9A876;outline-offset:3px}</style>
 </head>
 <body>
-<header class="nav">
- <div class="navin">
- <a class="brand" href="https://goprimeintelligence.com/" aria-label="Prime Intelligence Home">
- <img src="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6a41cd79c492ddc24ce64faa.png" alt="Prime Intelligence">
- </a>
- <button class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
- <nav class="navlinks" aria-label="Primary navigation">
- <a href="https://goprimeintelligence.com/">Home</a>
- <a href="https://goprimeintelligence.com/services">Services</a>
- <a href="https://goprimeintelligence.com/websites">Websites</a>
- <a href="https://goprimeintelligence.com/sysb4scale">Systems Before Scale</a>
- <a href="https://goprimeintelligence.com/aria">Aria</a>
- <a href="https://goprimeintelligence.com/avatar">Avatar</a>
- <a href="https://goprimeintelligence.com/pricing">Pricing</a>
- <a class="active" href="https://goprimeintelligence.com/vip">Funding</a>
- <a href="https://goprimeintelligence.com/fiveps">Five P's</a>
- <a class="newsletter-nav" href="https://goprimeintelligence.com/newsletter">Newsletter</a>
- <a class="nav-cta" href="https://api.primeview-media.com/widget/survey/vYqQxRaoPtBktnI50FiI">Start Here</a>
- </nav>
- </div>
-</header>
+<nav aria-label="Main navigation" id="pi-master">
+<div class="nav-inner">
+<a class="brand" href="https://goprimeintelligence.com/"><img alt="Prime Intelligence" src="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png"/></a>
+<button aria-controls="pi-navigation" aria-expanded="false" aria-label="Toggle navigation" class="mobile-toggle" type="button">Menu</button>
+<ul class="nav-links" id="pi-navigation"><li><a href="https://goprimeintelligence.com/">Home</a></li><li><a href="https://goprimeintelligence.com/restaurant-solutions">Restaurants</a></li><li><a href="https://goprimeintelligence.com/contractor-solutions">Contractors</a></li><li><a href="https://goprimeintelligence.com/services">Services &amp; Pricing</a></li><li><a href="https://goprimeintelligence.com/websites">Websites</a></li><li class="nav-group"><details><summary>Resources</summary><ul><li><a href="https://go.goprimeintelligence.com/tools">AI Business Tools</a></li><li><a href="https://goprimeintelligence.com/analyzer">Free Website Health Check</a></li><li><a href="https://goprimeintelligence.com/sysb4scale">Systems Before Scale</a></li><li><a href="https://goprimeintelligence.com/aria">Meet Aria</a></li><li><a href="https://goprimeintelligence.com/avatar">AI Avatars</a></li><li><a aria-current="page" href="https://goprimeintelligence.com/vip">Funding</a></li><li><a href="https://goprimeintelligence.com/#newsletter">Newsletter</a></li><li><a href="https://juwandavisphotography.com/connect">Connect</a></li><li><a href="https://goprimeintelligence.com/partners">Referral Partners</a></li></ul></details></li><li><a href="https://goprimeintelligence.com/#faq">FAQs</a></li><li><a class="nav-cta" href="https://api.primeview-media.com/widget/bookings/aria-prime-intelligencexuhcozeiybpb">Get Started</a></li></ul>
+</div>
+</nav>
 <main>
 <section class="hero"><div class="wrap"><div class="hero-grid"><div><div class="eyebrow">Prime Intelligence × VIP Business Credit</div><h1>Build the systems. Then explore the capital to grow.</h1><p>Prime Intelligence helps you strengthen the infrastructure behind your business. When your next move requires business credit or funding, our VIP Business Credit referral relationship gives you a direct path to check your business's fundability and explore potential options.</p><div class="actions"><a class="btn" href="https://bankable.vipbizfunds.com/agent/JDavis" rel="nofollow sponsored">Start My Business Success Scan</a><a class="btn ghost" href="https://goprimeintelligence.com/vip#how">See How It Works</a></div><div class="scanbar"><div class="scanpill"><strong>Step 1</strong>Business Info</div><div class="scanpill"><strong>Step 2</strong>Business Status</div><div class="scanpill"><strong>Step 3</strong>Business Credit</div><div class="scanpill"><strong>Step 4</strong>Scan Results</div></div></div><div class="video-shell"><video controls playsinline preload="metadata"><source src="https://assets.cdn.filesafe.space/v4CmwXtqWpSvpqyvM2lB/media/6abaa99672844d8ecf25ce27.mp4" type="video/mp4">Your browser does not support HTML5 video.</video><div class="video-note">A quick message from Juwan Davis, Prime Intelligence</div></div></div></div></section>
 <section class="section alt" id="options"><div class="wrap"><div class="head"><div class="eyebrow">Capital for the next move</div><h2>Funding solutions built around where your business stands today.</h2><p>VIP Business Credit offers business-credit and financing services designed to help entrepreneurs understand fundability, strengthen their business credit profile and explore appropriate capital options. Availability and terms depend on qualification. </p></div><div class="grid">
@@ -95,9 +84,27 @@
 </div></div></section>
 <section class="section" id="how"><div class="wrap"><div class="head"><div class="eyebrow">Funding Pre-Qualification & Business Success Scan</div><h2>Four steps to get a clearer picture of where your business stands.</h2><p>The VIP process begins with business information, then reviews business status and business credit before presenting scan results and potential next steps.</p></div><div class="steps"><div class="step"><h3>Some Business Info</h3><p>Begin through Juwan's referral link and provide the requested information about you and your business.</p></div><div class="step"><h3>The Business Status</h3><p>Answer questions that help establish the current status and readiness of the business.</p></div><div class="step"><h3>The Business Credit</h3><p>Continue through the business-credit portion of the scan so fundability factors can be reviewed.</p></div><div class="step"><h3>Your Scan Results</h3><p>Review the results and, where applicable, potential funding programs or next steps through VIP Business Credit.</p></div></div><div class="actions" style="margin-top:30px"><a class="btn" href="https://bankable.vipbizfunds.com/agent/JDavis" rel="nofollow sponsored">Start My Business Success Scan</a></div></div></section>
 <section class="section alt"><div class="wrap"><div class="split"><div><div class="eyebrow">Systems + capital</div><div class="head"><h2>Prime Intelligence handles the infrastructure. VIP handles the funding lane.</h2><p>This page is intentionally separate from Prime Intelligence's website, CRM, automation and AI packages. Prime Intelligence is not presenting itself as the lender. The goal is to connect business owners who need capital or credit guidance with a specialized funding resource.</p></div><a class="btn" href="https://bankable.vipbizfunds.com/agent/JDavis" rel="nofollow sponsored">Start My Business Success Scan</a></div><div class="box"><h3>Common reasons businesses explore funding</h3><ul class="check"><li>Working capital and cash-flow needs</li><li>Equipment, vehicles or tools</li><li>Inventory and expansion</li><li>Building a stronger business credit profile</li><li>Preparing for future financing</li><li>Understanding lender readiness before applying</li></ul></div></div></div></section>
-<section class="section"><div class="wrap"><div class="callout"><div class="eyebrow">Ready to see your options?</div><h2>Take the next step without guessing.</h2><p>Use the Prime Intelligence referral link to continue to VIP Business Credit and begin exploring your business's funding and fundability options.</p><div class="actions"><a class="btn" href="https://bankable.vipbizfunds.com/agent/JDavis" rel="nofollow sponsored">Start My Business Success Scan</a><a class="btn ghost" href="https://goprimeintelligence.com/">Back to Prime Intelligence</a></div><p class="fine">Prime Intelligence is not a bank or lender and does not make credit or funding approval decisions. Financing, credit products, amounts, rates, terms and approval are determined by the applicable provider and underwriting criteria. Prime Intelligence may receive referral compensation when a visitor uses the referral link on this page. No funding or approval is guaranteed.</p></div></div></section>
+<section class="section"><div class="wrap"><div class="callout"><div class="eyebrow">Ready to see your options?</div><h2>Take the next step without guessing.</h2><p>Use the Prime Intelligence referral link to continue to VIP Business Credit and begin exploring your business's funding and fundability options.</p><div class="actions"><a class="btn" href="https://bankable.vipbizfunds.com/agent/JDavis" rel="nofollow sponsored">Start My Business Success Scan</a><a class="btn ghost" href="https://goprimeintelligence.com/">Back to Prime Intelligence</a></div><p class="fine">Prime Intelligence is not a bank or lender and does not make credit or funding approval decisions. Financing, credit products, amounts, rates, terms and approval are determined by the applicable provider and underwriting criteria. Prime Intelligence may receive referral compensation when a visitor uses the referral link on this page. No funding or approval is guaranteed. <a href="https://vipbizfunds.com/" style="color:#d5b27a;text-decoration:underline">Learn more about VIP Business Credit.</a></p></div></div></section>
 </main>
-<footer class="footer"><div class="wrap footerin"><div>© 2026 Prime Intelligence. Systems Before Scale.</div><div><a href="https://goprimeintelligence.com/privacy-policy">Privacy</a>  ·  <a href="https://goprimeintelligence.com/terms-of-service">Terms</a>  ·  <a href="https://vipbizfunds.com/">VIP Business Credit</a></div></div></footer>
+<footer id="pi-footer">
+<div class="brand"><img alt="Prime Intelligence" src="https://files.leadconnectorhq.com/file/6b0c233fab9c968c9ce7e41f/untitled-4.png"/></div>
+<ul class="footer-links"><li><a href="https://goprimeintelligence.com/restaurant-solutions">Restaurant Solutions</a></li><li><a href="https://goprimeintelligence.com/contractor-solutions">Explore Contractor Solutions</a></li>
+<li><a href="https://goprimeintelligence.com/analyzer">Free Website Health Check</a></li>
+<li><a href="https://goprimeintelligence.com/services">Services &amp; Pricing</a></li>
+<li><a href="https://goprimeintelligence.com/websites">Websites</a></li>
+<li><a href="https://goprimeintelligence.com/#faq">FAQs</a></li>
+<li><a href="https://goprimeintelligence.com/sysb4scale">Systems Before Scale</a></li>
+<li><a href="https://goprimeintelligence.com/aria">Aria</a></li>
+<li><a href="https://goprimeintelligence.com/avatar">Avatar</a></li>
+<li><a href="https://goprimeintelligence.com/vip">Funding</a></li>
+<li><a href="https://primeview-media.com">Prime View Media</a></li>
+<li><a href="https://juwandavisphotography.com">Juwan Davis Photography</a></li>
+<li><a href="https://goprimeintelligence.com/serviceagreement">Service Agreement</a></li>
+<li><a href="https://goprimeintelligence.com/privacy-policy">Privacy</a></li>
+<li><a href="https://goprimeintelligence.com/terms-of-service/">Terms</a></li>
+<li><a href="https://goprimeintelligence.com/#newsletter">Newsletter</a></li><li><a href="https://api.primeview-media.com/widget/bookings/aria-prime-intelligencexuhcozeiybpb">Contact</a></li><li><a href="https://goprimeintelligence.com/partners">Referral Partners</a></li></ul>
+<div class="footer-copy">© Prime Intelligence</div>
+</footer>
 <br>
 <!-- Prime Intelligence GHL Chatbot -->
 <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6a96bae0022028b919f5ab64"></script>
@@ -117,18 +124,8 @@ document.addEventListener("DOMContentLoaded",function(){
     targets.forEach(el=>io.observe(el));
   } else targets.forEach(el=>el.classList.add("pi-visible"));
 
-  const toggle=document.querySelector(".mobile-toggle");
-  const menu=document.querySelector(".navlinks");
-  if(toggle&&menu){
-    toggle.addEventListener("click",function(){
-      const open=menu.classList.toggle("open");
-      toggle.setAttribute("aria-expanded",open?"true":"false");
-    });
-    menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
-      menu.classList.remove("open");toggle.setAttribute("aria-expanded","false");
-    }));
-  }
 });
 </script>
 
+<script>(()=>{const toggle=document.querySelector('.mobile-toggle'), menu=document.querySelector('.nav-links'); const close=()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');menu.querySelectorAll('details').forEach(d=>d.open=false)};toggle.addEventListener('click',()=>{const open=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open))});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.addEventListener('click',e=>{if(!e.target.closest('nav'))close()});menu.querySelectorAll('details').forEach(d=>d.addEventListener('toggle',()=>{if(d.open)menu.querySelectorAll('details').forEach(o=>{if(o!==d)o.open=false})}));})();</script>
 </body></html>
