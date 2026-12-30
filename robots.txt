@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://goprimeintelligence.com/sitemap.xml
