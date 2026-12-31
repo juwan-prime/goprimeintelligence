@@ -16,3 +16,12 @@ body:has(.pi-call-button){padding-bottom:72px}
 .pi-demo-button svg{width:17px;height:17px;flex:0 0 auto;fill:#0d0d0d}
 @media (max-width:640px){.pi-demo-button{left:max(10px,env(safe-area-inset-left));bottom:max(10px,env(safe-area-inset-bottom));font-size:11.5px;padding:9px 12px;gap:6px;max-width:56vw}.pi-demo-button svg{width:15px;height:15px}.pi-call-button{max-width:40vw}}
 @media print{.pi-demo-button{display:none!important}}
+
+.pi-demo-short{display:none}
+@media (max-width:480px){
+ .pi-demo-full{display:none}.pi-demo-short{display:inline}
+ .pi-demo-button,.pi-call-button{min-height:44px;box-sizing:border-box;font-size:12px;padding:10px 12px;gap:6px}
+ .pi-demo-button{left:max(8px,env(safe-area-inset-left));bottom:max(8px,env(safe-area-inset-bottom));max-width:calc(50vw - 12px)}
+ .pi-call-button{right:max(8px,env(safe-area-inset-right));bottom:calc(max(8px,env(safe-area-inset-bottom)) + 60px);max-width:calc(50vw - 12px)}
+ .pi-call-button .pi-call-number{display:none}
+}
